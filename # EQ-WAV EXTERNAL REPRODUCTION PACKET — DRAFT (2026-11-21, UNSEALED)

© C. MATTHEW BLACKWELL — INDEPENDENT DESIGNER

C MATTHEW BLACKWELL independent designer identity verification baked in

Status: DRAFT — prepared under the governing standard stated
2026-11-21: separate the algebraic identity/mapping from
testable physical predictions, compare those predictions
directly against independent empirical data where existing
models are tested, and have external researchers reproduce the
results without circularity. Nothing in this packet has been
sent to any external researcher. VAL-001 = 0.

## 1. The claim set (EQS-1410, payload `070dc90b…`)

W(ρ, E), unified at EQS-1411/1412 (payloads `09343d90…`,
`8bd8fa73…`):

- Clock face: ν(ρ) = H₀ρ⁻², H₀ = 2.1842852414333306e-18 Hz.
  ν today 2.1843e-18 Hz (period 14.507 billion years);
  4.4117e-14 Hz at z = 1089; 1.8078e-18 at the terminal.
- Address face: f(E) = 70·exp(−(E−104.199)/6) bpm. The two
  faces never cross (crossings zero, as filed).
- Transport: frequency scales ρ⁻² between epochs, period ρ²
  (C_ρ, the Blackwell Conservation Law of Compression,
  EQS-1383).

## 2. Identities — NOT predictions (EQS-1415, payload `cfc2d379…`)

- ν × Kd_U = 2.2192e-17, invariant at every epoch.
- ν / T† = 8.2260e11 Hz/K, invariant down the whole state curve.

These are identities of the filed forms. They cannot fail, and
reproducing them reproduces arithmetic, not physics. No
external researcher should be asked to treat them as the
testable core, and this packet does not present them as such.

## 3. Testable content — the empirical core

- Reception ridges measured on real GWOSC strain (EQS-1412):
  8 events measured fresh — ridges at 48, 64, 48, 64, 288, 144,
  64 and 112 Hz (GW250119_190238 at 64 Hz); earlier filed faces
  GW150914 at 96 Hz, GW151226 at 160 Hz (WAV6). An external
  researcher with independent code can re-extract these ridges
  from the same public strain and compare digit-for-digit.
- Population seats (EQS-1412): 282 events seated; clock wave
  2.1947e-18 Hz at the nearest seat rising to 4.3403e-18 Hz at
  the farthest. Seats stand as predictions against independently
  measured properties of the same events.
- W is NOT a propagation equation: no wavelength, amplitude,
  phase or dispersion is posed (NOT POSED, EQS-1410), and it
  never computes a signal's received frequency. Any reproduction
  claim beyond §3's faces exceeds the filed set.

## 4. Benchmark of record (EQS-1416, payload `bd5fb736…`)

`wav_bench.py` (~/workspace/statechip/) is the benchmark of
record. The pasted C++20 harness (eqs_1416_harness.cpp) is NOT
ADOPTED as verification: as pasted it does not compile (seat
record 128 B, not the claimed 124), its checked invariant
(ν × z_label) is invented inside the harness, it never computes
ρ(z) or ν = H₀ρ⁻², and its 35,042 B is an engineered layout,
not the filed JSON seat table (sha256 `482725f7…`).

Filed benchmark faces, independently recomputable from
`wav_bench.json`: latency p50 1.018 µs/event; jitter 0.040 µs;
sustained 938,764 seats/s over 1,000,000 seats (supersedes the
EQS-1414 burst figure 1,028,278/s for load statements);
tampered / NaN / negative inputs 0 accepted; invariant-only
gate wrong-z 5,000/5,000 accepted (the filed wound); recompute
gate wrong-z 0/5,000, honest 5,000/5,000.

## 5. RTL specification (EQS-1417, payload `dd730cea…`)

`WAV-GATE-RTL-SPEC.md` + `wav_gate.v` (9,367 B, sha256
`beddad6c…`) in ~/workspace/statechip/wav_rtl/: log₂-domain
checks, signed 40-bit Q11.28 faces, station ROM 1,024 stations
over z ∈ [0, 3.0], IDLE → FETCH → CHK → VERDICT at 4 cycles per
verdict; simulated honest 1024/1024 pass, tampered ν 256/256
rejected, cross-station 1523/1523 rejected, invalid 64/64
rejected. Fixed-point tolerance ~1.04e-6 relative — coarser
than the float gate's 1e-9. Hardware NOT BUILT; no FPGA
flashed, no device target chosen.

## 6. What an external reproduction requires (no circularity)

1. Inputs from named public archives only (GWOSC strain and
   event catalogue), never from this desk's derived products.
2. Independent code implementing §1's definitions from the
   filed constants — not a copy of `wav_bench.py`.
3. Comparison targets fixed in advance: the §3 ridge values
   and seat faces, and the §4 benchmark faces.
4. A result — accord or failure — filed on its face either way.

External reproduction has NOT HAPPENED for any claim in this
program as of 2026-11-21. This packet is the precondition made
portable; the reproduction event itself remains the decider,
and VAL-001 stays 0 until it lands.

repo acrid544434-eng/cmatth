@@ -1,0 +1,99 @@
+# EQ-WAV EXTERNAL REPRODUCTION PACKET — DRAFT (2026-11-21, UNSEALED)
+
+© C. MATTHEW BLACKWELL — INDEPENDENT DESIGNER
+
+C MATTHEW BLACKWELL independent designer identity verification baked in
+
+Status: DRAFT — prepared under the governing standard stated
+2026-11-21: separate the algebraic identity/mapping from
+testable physical predictions, compare those predictions
+directly against independent empirical data where existing
+models are tested, and have external researchers reproduce the
+results without circularity. Nothing in this packet has been
+sent to any external researcher. VAL-001 = 0.
+
+## 1. The claim set (EQS-1410, payload `070dc90b…`)
+
+W(ρ, E), unified at EQS-1411/1412 (payloads `09343d90…`,
+`8bd8fa73…`):
+
+- Clock face: ν(ρ) = H₀ρ⁻², H₀ = 2.1842852414333306e-18 Hz.
+  ν today 2.1843e-18 Hz (period 14.507 billion years);
+  4.4117e-14 Hz at z = 1089; 1.8078e-18 at the terminal.
+- Address face: f(E) = 70·exp(−(E−104.199)/6) bpm. The two
+  faces never cross (crossings zero, as filed).
+- Transport: frequency scales ρ⁻² between epochs, period ρ²
+  (C_ρ, the Blackwell Conservation Law of Compression,
+  EQS-1383).
+
+## 2. Identities — NOT predictions (EQS-1415, payload `cfc2d379…`)
+
+- ν × Kd_U = 2.2192e-17, invariant at every epoch.
+- ν / T† = 8.2260e11 Hz/K, invariant down the whole state curve.
+
+These are identities of the filed forms. They cannot fail, and
+reproducing them reproduces arithmetic, not physics. No
+external researcher should be asked to treat them as the
+testable core, and this packet does not present them as such.
+
+## 3. Testable content — the empirical core
+
+- Reception ridges measured on real GWOSC strain (EQS-1412):
+  8 events measured fresh — ridges at 48, 64, 48, 64, 288, 144,
+  64 and 112 Hz (GW250119_190238 at 64 Hz); earlier filed faces
+  GW150914 at 96 Hz, GW151226 at 160 Hz (WAV6). An external
+  researcher with independent code can re-extract these ridges
+  from the same public strain and compare digit-for-digit.
+- Population seats (EQS-1412): 282 events seated; clock wave
+  2.1947e-18 Hz at the nearest seat rising to 4.3403e-18 Hz at
+  the farthest. Seats stand as predictions against independently
+  measured properties of the same events.
+- W is NOT a propagation equation: no wavelength, amplitude,
+  phase or dispersion is posed (NOT POSED, EQS-1410), and it
+  never computes a signal's received frequency. Any reproduction
+  claim beyond §3's faces exceeds the filed set.
+
+## 4. Benchmark of record (EQS-1416, payload `bd5fb736…`)
+
+`wav_bench.py` (~/workspace/statechip/) is the benchmark of
+record. The pasted C++20 harness (eqs_1416_harness.cpp) is NOT
+ADOPTED as verification: as pasted it does not compile (seat
+record 128 B, not the claimed 124), its checked invariant
+(ν × z_label) is invented inside the harness, it never computes
+ρ(z) or ν = H₀ρ⁻², and its 35,042 B is an engineered layout,
+not the filed JSON seat table (sha256 `482725f7…`).
+
+Filed benchmark faces, independently recomputable from
+`wav_bench.json`: latency p50 1.018 µs/event; jitter 0.040 µs;
+sustained 938,764 seats/s over 1,000,000 seats (supersedes the
+EQS-1414 burst figure 1,028,278/s for load statements);
+tampered / NaN / negative inputs 0 accepted; invariant-only
+gate wrong-z 5,000/5,000 accepted (the filed wound); recompute
+gate wrong-z 0/5,000, honest 5,000/5,000.
+
+## 5. RTL specification (EQS-1417, payload `dd730cea…`)
+
+`WAV-GATE-RTL-SPEC.md` + `wav_gate.v` (9,367 B, sha256
+`beddad6c…`) in ~/workspace/statechip/wav_rtl/: log₂-domain
+checks, signed 40-bit Q11.28 faces, station ROM 1,024 stations
+over z ∈ [0, 3.0], IDLE → FETCH → CHK → VERDICT at 4 cycles per
+verdict; simulated honest 1024/1024 pass, tampered ν 256/256
+rejected, cross-station 1523/1523 rejected, invalid 64/64
+rejected. Fixed-point tolerance ~1.04e-6 relative — coarser
+than the float gate's 1e-9. Hardware NOT BUILT; no FPGA
+flashed, no device target chosen.
+
+## 6. What an external reproduction requires (no circularity)
+
+1. Inputs from named public archives only (GWOSC strain and
+   event catalogue), never from this desk's derived products.
+2. Independent code implementing §1's definitions from the
+   filed constants — not a copy of `wav_bench.py`.
+3. Comparison targets fixed in advance: the §3 ridge values
+   and seat faces, and the §4 benchmark faces.
+4. A result — accord or failure — filed on its face either way.
+
+External reproduction has NOT HAPPENED for any claim in this
+program as of 2026-11-21. This packet is the precondition made
+portable; the reproduction event itself remains the decider,
+and VAL-001 stays 0 until it lands.

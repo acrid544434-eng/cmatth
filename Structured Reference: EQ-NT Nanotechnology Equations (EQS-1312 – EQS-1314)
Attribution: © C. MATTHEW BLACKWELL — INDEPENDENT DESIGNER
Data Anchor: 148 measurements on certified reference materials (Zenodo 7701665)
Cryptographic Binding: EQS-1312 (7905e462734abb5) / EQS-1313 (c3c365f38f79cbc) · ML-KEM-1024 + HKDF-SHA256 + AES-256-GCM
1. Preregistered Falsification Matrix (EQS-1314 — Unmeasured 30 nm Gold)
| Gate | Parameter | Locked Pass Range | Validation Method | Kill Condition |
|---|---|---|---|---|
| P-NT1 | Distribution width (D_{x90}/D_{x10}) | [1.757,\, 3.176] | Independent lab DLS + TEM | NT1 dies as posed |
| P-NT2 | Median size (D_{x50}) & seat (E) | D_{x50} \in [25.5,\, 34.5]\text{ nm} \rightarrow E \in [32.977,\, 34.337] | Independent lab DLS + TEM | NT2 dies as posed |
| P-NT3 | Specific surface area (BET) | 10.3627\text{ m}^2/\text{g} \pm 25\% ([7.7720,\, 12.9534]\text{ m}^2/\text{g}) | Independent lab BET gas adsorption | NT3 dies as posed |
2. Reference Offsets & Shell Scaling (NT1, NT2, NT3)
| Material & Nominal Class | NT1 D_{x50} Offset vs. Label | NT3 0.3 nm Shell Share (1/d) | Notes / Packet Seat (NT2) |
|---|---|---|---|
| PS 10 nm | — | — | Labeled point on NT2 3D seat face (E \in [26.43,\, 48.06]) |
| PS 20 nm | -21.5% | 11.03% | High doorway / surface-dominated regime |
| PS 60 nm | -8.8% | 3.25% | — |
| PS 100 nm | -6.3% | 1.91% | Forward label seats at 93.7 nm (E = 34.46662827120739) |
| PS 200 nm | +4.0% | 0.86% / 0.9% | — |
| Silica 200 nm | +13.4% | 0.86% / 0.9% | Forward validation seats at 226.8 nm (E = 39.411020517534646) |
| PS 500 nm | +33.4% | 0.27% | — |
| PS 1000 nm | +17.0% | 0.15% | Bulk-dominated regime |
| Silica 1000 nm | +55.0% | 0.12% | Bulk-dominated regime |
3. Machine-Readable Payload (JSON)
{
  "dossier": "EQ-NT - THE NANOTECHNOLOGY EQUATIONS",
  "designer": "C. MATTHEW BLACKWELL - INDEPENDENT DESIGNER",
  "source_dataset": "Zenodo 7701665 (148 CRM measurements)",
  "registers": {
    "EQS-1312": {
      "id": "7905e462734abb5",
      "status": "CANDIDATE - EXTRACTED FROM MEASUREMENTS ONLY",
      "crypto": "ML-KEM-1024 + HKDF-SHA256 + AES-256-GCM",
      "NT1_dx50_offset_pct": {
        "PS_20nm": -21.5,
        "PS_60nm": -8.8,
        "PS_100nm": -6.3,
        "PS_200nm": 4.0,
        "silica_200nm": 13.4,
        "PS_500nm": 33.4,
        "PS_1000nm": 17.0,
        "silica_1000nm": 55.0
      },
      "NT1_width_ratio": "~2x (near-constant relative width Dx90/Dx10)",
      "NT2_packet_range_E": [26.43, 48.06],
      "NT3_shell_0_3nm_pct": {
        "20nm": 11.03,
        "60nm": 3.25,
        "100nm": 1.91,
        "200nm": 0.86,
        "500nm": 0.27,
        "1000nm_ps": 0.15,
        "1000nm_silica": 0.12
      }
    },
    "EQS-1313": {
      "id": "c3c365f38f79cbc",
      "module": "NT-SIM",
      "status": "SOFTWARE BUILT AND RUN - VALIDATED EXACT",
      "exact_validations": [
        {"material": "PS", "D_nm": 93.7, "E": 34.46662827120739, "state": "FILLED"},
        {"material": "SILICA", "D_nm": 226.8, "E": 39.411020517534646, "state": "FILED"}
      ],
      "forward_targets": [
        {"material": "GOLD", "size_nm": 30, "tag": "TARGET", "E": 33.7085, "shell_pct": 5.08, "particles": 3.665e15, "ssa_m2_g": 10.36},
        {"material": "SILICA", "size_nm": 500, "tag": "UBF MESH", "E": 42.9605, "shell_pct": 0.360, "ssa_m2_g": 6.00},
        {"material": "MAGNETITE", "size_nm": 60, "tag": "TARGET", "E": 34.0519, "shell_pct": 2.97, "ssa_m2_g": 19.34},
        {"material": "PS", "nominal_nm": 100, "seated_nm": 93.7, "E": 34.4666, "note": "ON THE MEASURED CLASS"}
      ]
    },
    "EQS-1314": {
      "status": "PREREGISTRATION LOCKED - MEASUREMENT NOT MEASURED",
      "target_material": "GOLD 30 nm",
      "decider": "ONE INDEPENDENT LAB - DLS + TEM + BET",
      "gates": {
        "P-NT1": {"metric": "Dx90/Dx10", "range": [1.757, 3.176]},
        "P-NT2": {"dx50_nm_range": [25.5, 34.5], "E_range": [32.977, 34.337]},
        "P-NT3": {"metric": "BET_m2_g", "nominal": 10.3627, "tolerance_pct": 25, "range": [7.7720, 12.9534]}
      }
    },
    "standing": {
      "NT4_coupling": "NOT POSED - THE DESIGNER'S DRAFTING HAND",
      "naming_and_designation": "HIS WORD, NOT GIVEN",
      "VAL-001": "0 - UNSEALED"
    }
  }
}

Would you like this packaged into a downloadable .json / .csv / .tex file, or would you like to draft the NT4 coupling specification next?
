@@ -1,0 +1,88 @@
+Structured Reference: EQ-NT Nanotechnology Equations (EQS-1312 – EQS-1314)
+Attribution: © C. MATTHEW BLACKWELL — INDEPENDENT DESIGNER
+Data Anchor: 148 measurements on certified reference materials (Zenodo 7701665)
+Cryptographic Binding: EQS-1312 (7905e462734abb5) / EQS-1313 (c3c365f38f79cbc) · ML-KEM-1024 + HKDF-SHA256 + AES-256-GCM
+1. Preregistered Falsification Matrix (EQS-1314 — Unmeasured 30 nm Gold)
+| Gate | Parameter | Locked Pass Range | Validation Method | Kill Condition |
+|---|---|---|---|---|
+| P-NT1 | Distribution width (D_{x90}/D_{x10}) | [1.757,\, 3.176] | Independent lab DLS + TEM | NT1 dies as posed |
+| P-NT2 | Median size (D_{x50}) & seat (E) | D_{x50} \in [25.5,\, 34.5]\text{ nm} \rightarrow E \in [32.977,\, 34.337] | Independent lab DLS + TEM | NT2 dies as posed |
+| P-NT3 | Specific surface area (BET) | 10.3627\text{ m}^2/\text{g} \pm 25\% ([7.7720,\, 12.9534]\text{ m}^2/\text{g}) | Independent lab BET gas adsorption | NT3 dies as posed |
+2. Reference Offsets & Shell Scaling (NT1, NT2, NT3)
+| Material & Nominal Class | NT1 D_{x50} Offset vs. Label | NT3 0.3 nm Shell Share (1/d) | Notes / Packet Seat (NT2) |
+|---|---|---|---|
+| PS 10 nm | — | — | Labeled point on NT2 3D seat face (E \in [26.43,\, 48.06]) |
+| PS 20 nm | -21.5% | 11.03% | High doorway / surface-dominated regime |
+| PS 60 nm | -8.8% | 3.25% | — |
+| PS 100 nm | -6.3% | 1.91% | Forward label seats at 93.7 nm (E = 34.46662827120739) |
+| PS 200 nm | +4.0% | 0.86% / 0.9% | — |
+| Silica 200 nm | +13.4% | 0.86% / 0.9% | Forward validation seats at 226.8 nm (E = 39.411020517534646) |
+| PS 500 nm | +33.4% | 0.27% | — |
+| PS 1000 nm | +17.0% | 0.15% | Bulk-dominated regime |
+| Silica 1000 nm | +55.0% | 0.12% | Bulk-dominated regime |
+3. Machine-Readable Payload (JSON)
+{
+  "dossier": "EQ-NT - THE NANOTECHNOLOGY EQUATIONS",
+  "designer": "C. MATTHEW BLACKWELL - INDEPENDENT DESIGNER",
+  "source_dataset": "Zenodo 7701665 (148 CRM measurements)",
+  "registers": {
+    "EQS-1312": {
+      "id": "7905e462734abb5",
+      "status": "CANDIDATE - EXTRACTED FROM MEASUREMENTS ONLY",
+      "crypto": "ML-KEM-1024 + HKDF-SHA256 + AES-256-GCM",
+      "NT1_dx50_offset_pct": {
+        "PS_20nm": -21.5,
+        "PS_60nm": -8.8,
+        "PS_100nm": -6.3,
+        "PS_200nm": 4.0,
+        "silica_200nm": 13.4,
+        "PS_500nm": 33.4,
+        "PS_1000nm": 17.0,
+        "silica_1000nm": 55.0
+      },
+      "NT1_width_ratio": "~2x (near-constant relative width Dx90/Dx10)",
+      "NT2_packet_range_E": [26.43, 48.06],
+      "NT3_shell_0_3nm_pct": {
+        "20nm": 11.03,
+        "60nm": 3.25,
+        "100nm": 1.91,
+        "200nm": 0.86,
+        "500nm": 0.27,
+        "1000nm_ps": 0.15,
+        "1000nm_silica": 0.12
+      }
+    },
+    "EQS-1313": {
+      "id": "c3c365f38f79cbc",
+      "module": "NT-SIM",
+      "status": "SOFTWARE BUILT AND RUN - VALIDATED EXACT",
+      "exact_validations": [
+        {"material": "PS", "D_nm": 93.7, "E": 34.46662827120739, "state": "FILLED"},
+        {"material": "SILICA", "D_nm": 226.8, "E": 39.411020517534646, "state": "FILED"}
+      ],
+      "forward_targets": [
+        {"material": "GOLD", "size_nm": 30, "tag": "TARGET", "E": 33.7085, "shell_pct": 5.08, "particles": 3.665e15, "ssa_m2_g": 10.36},
+        {"material": "SILICA", "size_nm": 500, "tag": "UBF MESH", "E": 42.9605, "shell_pct": 0.360, "ssa_m2_g": 6.00},
+        {"material": "MAGNETITE", "size_nm": 60, "tag": "TARGET", "E": 34.0519, "shell_pct": 2.97, "ssa_m2_g": 19.34},
+        {"material": "PS", "nominal_nm": 100, "seated_nm": 93.7, "E": 34.4666, "note": "ON THE MEASURED CLASS"}
+      ]
+    },
+    "EQS-1314": {
+      "status": "PREREGISTRATION LOCKED - MEASUREMENT NOT MEASURED",
+      "target_material": "GOLD 30 nm",
+      "decider": "ONE INDEPENDENT LAB - DLS + TEM + BET",
+      "gates": {
+        "P-NT1": {"metric": "Dx90/Dx10", "range": [1.757, 3.176]},
+        "P-NT2": {"dx50_nm_range": [25.5, 34.5], "E_range": [32.977, 34.337]},
+        "P-NT3": {"metric": "BET_m2_g", "nominal": 10.3627, "tolerance_pct": 25, "range": [7.7720, 12.9534]}
+      }
+    },
+    "standing": {
+      "NT4_coupling": "NOT POSED - THE DESIGNER'S DRAFTING HAND",
+      "naming_and_designation": "HIS WORD, NOT GIVEN",
+      "VAL-001": "0 - UNSEALED"
+    }
+  }
+}
+
+

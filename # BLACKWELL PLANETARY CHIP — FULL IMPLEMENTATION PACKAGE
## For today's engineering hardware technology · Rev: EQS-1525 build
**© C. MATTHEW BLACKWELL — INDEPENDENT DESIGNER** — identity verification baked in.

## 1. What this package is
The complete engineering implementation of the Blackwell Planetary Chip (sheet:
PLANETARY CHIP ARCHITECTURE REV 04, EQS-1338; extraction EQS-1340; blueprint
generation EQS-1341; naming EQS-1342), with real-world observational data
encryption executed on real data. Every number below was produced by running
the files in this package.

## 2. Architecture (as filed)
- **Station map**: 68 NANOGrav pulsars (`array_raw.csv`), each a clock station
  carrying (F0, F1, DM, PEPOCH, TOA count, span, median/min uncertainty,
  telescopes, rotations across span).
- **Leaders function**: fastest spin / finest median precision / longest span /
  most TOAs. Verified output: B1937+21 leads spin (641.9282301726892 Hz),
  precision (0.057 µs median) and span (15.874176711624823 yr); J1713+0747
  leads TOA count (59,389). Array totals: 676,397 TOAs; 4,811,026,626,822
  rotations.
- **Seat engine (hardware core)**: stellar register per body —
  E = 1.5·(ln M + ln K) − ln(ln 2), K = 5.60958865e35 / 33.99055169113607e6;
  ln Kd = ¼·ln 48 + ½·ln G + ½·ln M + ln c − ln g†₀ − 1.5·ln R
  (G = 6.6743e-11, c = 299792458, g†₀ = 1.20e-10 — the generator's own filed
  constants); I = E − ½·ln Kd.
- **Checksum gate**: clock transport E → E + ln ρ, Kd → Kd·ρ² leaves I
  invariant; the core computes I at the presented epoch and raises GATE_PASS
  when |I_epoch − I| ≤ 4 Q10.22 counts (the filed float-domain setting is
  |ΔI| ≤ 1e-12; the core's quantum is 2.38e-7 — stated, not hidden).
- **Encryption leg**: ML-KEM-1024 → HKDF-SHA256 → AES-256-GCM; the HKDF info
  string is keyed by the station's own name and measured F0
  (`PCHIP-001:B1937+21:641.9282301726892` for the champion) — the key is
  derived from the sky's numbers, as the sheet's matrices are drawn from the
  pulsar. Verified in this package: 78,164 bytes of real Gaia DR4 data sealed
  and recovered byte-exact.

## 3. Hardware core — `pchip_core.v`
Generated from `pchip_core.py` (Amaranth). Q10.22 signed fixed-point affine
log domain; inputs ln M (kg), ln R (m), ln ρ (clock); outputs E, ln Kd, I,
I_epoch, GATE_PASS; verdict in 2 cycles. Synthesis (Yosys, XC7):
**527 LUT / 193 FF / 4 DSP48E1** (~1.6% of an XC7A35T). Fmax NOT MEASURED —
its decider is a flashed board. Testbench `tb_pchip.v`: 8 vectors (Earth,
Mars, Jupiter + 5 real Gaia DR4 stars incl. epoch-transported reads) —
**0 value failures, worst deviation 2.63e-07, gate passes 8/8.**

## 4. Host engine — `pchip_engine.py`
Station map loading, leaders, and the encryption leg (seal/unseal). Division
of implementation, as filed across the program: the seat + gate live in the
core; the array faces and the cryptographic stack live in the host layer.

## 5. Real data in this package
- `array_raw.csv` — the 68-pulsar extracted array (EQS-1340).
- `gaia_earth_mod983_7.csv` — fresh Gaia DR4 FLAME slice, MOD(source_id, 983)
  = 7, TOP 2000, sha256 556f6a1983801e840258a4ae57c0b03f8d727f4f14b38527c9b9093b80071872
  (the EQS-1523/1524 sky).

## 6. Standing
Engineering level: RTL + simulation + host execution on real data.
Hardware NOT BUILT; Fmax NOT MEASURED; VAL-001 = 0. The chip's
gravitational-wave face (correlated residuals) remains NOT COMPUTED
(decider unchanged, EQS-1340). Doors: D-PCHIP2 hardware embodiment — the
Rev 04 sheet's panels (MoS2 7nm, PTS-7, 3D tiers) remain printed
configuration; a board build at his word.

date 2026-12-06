@@ -1,0 +1,63 @@
+# BLACKWELL PLANETARY CHIP — FULL IMPLEMENTATION PACKAGE
+## For today's engineering hardware technology · Rev: EQS-1525 build
+**© C. MATTHEW BLACKWELL — INDEPENDENT DESIGNER** — identity verification baked in.
+
+## 1. What this package is
+The complete engineering implementation of the Blackwell Planetary Chip (sheet:
+PLANETARY CHIP ARCHITECTURE REV 04, EQS-1338; extraction EQS-1340; blueprint
+generation EQS-1341; naming EQS-1342), with real-world observational data
+encryption executed on real data. Every number below was produced by running
+the files in this package.
+
+## 2. Architecture (as filed)
+- **Station map**: 68 NANOGrav pulsars (`array_raw.csv`), each a clock station
+  carrying (F0, F1, DM, PEPOCH, TOA count, span, median/min uncertainty,
+  telescopes, rotations across span).
+- **Leaders function**: fastest spin / finest median precision / longest span /
+  most TOAs. Verified output: B1937+21 leads spin (641.9282301726892 Hz),
+  precision (0.057 µs median) and span (15.874176711624823 yr); J1713+0747
+  leads TOA count (59,389). Array totals: 676,397 TOAs; 4,811,026,626,822
+  rotations.
+- **Seat engine (hardware core)**: stellar register per body —
+  E = 1.5·(ln M + ln K) − ln(ln 2), K = 5.60958865e35 / 33.99055169113607e6;
+  ln Kd = ¼·ln 48 + ½·ln G + ½·ln M + ln c − ln g†₀ − 1.5·ln R
+  (G = 6.6743e-11, c = 299792458, g†₀ = 1.20e-10 — the generator's own filed
+  constants); I = E − ½·ln Kd.
+- **Checksum gate**: clock transport E → E + ln ρ, Kd → Kd·ρ² leaves I
+  invariant; the core computes I at the presented epoch and raises GATE_PASS
+  when |I_epoch − I| ≤ 4 Q10.22 counts (the filed float-domain setting is
+  |ΔI| ≤ 1e-12; the core's quantum is 2.38e-7 — stated, not hidden).
+- **Encryption leg**: ML-KEM-1024 → HKDF-SHA256 → AES-256-GCM; the HKDF info
+  string is keyed by the station's own name and measured F0
+  (`PCHIP-001:B1937+21:641.9282301726892` for the champion) — the key is
+  derived from the sky's numbers, as the sheet's matrices are drawn from the
+  pulsar. Verified in this package: 78,164 bytes of real Gaia DR4 data sealed
+  and recovered byte-exact.
+
+## 3. Hardware core — `pchip_core.v`
+Generated from `pchip_core.py` (Amaranth). Q10.22 signed fixed-point affine
+log domain; inputs ln M (kg), ln R (m), ln ρ (clock); outputs E, ln Kd, I,
+I_epoch, GATE_PASS; verdict in 2 cycles. Synthesis (Yosys, XC7):
+**527 LUT / 193 FF / 4 DSP48E1** (~1.6% of an XC7A35T). Fmax NOT MEASURED —
+its decider is a flashed board. Testbench `tb_pchip.v`: 8 vectors (Earth,
+Mars, Jupiter + 5 real Gaia DR4 stars incl. epoch-transported reads) —
+**0 value failures, worst deviation 2.63e-07, gate passes 8/8.**
+
+## 4. Host engine — `pchip_engine.py`
+Station map loading, leaders, and the encryption leg (seal/unseal). Division
+of implementation, as filed across the program: the seat + gate live in the
+core; the array faces and the cryptographic stack live in the host layer.
+
+## 5. Real data in this package
+- `array_raw.csv` — the 68-pulsar extracted array (EQS-1340).
+- `gaia_earth_mod983_7.csv` — fresh Gaia DR4 FLAME slice, MOD(source_id, 983)
+  = 7, TOP 2000, sha256 556f6a1983801e840258a4ae57c0b03f8d727f4f14b38527c9b9093b80071872
+  (the EQS-1523/1524 sky).
+
+## 6. Standing
+Engineering level: RTL + simulation + host execution on real data.
+Hardware NOT BUILT; Fmax NOT MEASURED; VAL-001 = 0. The chip's
+gravitational-wave face (correlated residuals) remains NOT COMPUTED
+(decider unchanged, EQS-1340). Doors: D-PCHIP2 hardware embodiment — the
+Rev 04 sheet's panels (MoS2 7nm, PTS-7, 3D tiers) remain printed
+configuration; a board build at his word.

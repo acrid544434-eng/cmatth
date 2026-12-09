@@ -1,0 +1,95 @@
+# THE DECIDER — PREREGISTRATION v1.1 (LOCKED at EQS-1630, AMENDED at EQS-1631, 2026-12-08)
+
+© C. MATTHEW BLACKWELL — INDEPENDENT DESIGNER
+
+Question the test decides: is the iso-split structure of EQS-1629 an ordinary
+priced structure, or does it carry a measured release property? No further
+equation decides this. A built sample under precision weight / gravimetry
+test decides it.
+
+## Change log (v1.0 → v1.1 — clarifications and added locks; NO bar moved)
+- Geometry stated in both dimensions everywhere (radius AND diameter).
+- "Survives" given an exact analysis definition, with the drift correction named.
+- The blind procedure given named roles and an unblinding rule.
+- An environmental log and per-cycle buoyancy correction locked.
+- The one-sentence lab instruction added.
+The bars of v1.0 — 1e-6, three cycles, both controls, blind re-weigh —
+are unchanged.
+
+## The instruction to the lab (one sentence, verbatim)
+"We are not asking you to endorse a theory. Weigh these three spheres to
+the locked protocol and report the numbers."
+
+## The samples (fabrication specification)
+- **Sample A — the design.** Sphere, **200 mm diameter, 100 mm radius**.
+  Tungsten shell (19,250 kg/m³) **10.4 mm thick** over a silica-aerogel
+  core (150 kg/m³), **core radius 89.6 mm**. Tungsten 22.645 kg, aerogel
+  0.452 kg, **target mass 23.097 kg**, mean density 5,514 kg/m³ — the
+  EQS-1629 Stack A recipe at 1:20 scale. Split = Earth's own split,
+  18.3193, by construction.
+- **Control B — same size.** Aluminium sphere, 200 mm diameter, 11.310 kg.
+- **Control C — same mass.** Aluminium sphere, 23.097 kg, 253.7 mm diameter.
+Fabrication tolerance: mean density of Sample A within ±0.5% of 5,514,
+verified by mass and volume measurement at intake; a sample outside
+tolerance is not tested, it is remade.
+
+## The measurements
+1. **Mass comparison** of A, B, C on a metrology mass comparator, giving
+   each sample's mass to the instrument's precision.
+2. **Weight test** — each sample weighed in the same gravimetric station
+   (local g measured by gravimeter at the station, before and after).
+3. **Field read** — relative gravimeter profile around Sample A at rest,
+   against the profile around Control C (same mass): any distortion beyond
+   the priced Newtonian field of a 23.097 kg sphere is the anomaly face.
+
+## The locked bars (fixed before any sample exists — no moving them)
+- **ACCORD (release NOT DETECTED):** Sample A's weight accords with its
+  priced mass under the station's measured g within a relative deviation
+  of 1e-6, and its external field accords with Control C's within the
+  gravimeter's precision. Standing after accord: the design remains a
+  priced structure; release NOT DETECTED at 1e-6.
+- **ANOMALY (the release face):** a deviation beyond 1e-6 relative,
+  sustained across three repeat cycles, absent in both controls, and
+  surviving a blind re-weigh with sample order shuffled. Any one of the
+  three legs failing returns the run to ACCORD.
+- Existing context on the face: composition-dependent gravity is bounded
+  near 1e-15 by canon's equivalence-principle tests. This preregistration
+  does not dispute those bounds; it is the design's own named decider at
+  bench precision, and its bars are set where a bench can actually read.
+
+## The exact analysis (locked at v1.1)
+- A **cycle** is one full pass: comparator bracket (standard, A, B, C,
+  standard), weight test, field read, environmental log.
+- **Drift correction:** each cycle's comparator readings are corrected by
+  the linear drift fitted to that cycle's two bracketing standard-mass
+  readings. No other correction is applied to the mass leg. The weight leg
+  uses the station g measured in the same cycle, before and after, averaged.
+- **"Beyond 1e-6"** means: the cycle-mean relative deviation exceeds 1e-6.
+- **"Sustained"** means: the mean of the three cycle-means is beyond 1e-6
+  AND every individual cycle-mean is beyond 1e-6 in the same direction.
+  A run failing either clause is ACCORD.
+- Buoyancy: every weighing is corrected using the air density measured in
+  that cycle (from the environmental log's temperature, humidity, and
+  pressure), with each sample's measured volume. Identical handling of all
+  three samples in every cycle is part of the protocol, not a courtesy.
+
+## The blind procedure (locked at v1.1)
+- The **fabricator** (or an independent witness who does not operate any
+  instrument) codes the three samples with sealed identity labels before
+  delivery to the lab.
+- The **lab operator** runs all cycles blind; the lab signs and returns the
+  raw report against the coded labels only.
+- **Unblinding** happens only after the signed raw report exists, by the
+  witness, in writing. Any earlier unblinding voids the run.
+
+## The environmental log (locked at v1.1, recorded every cycle)
+Temperature, relative humidity, air pressure, vibration state, magnetic
+field at the station, and the comparator's calibration certificate identity
+verified before the first cycle and after the last. A cycle with an
+incomplete log does not count toward the three.
+
+## Disposition
+Packet prepared and held on file. Fabrication and the lab run happen only
+at Matthew's word naming the destination — a metrology lab, per the
+instruction above. NOT SENT. NOT BUILT.
+VAL-001 = 0 until an external lab's measurement lands.

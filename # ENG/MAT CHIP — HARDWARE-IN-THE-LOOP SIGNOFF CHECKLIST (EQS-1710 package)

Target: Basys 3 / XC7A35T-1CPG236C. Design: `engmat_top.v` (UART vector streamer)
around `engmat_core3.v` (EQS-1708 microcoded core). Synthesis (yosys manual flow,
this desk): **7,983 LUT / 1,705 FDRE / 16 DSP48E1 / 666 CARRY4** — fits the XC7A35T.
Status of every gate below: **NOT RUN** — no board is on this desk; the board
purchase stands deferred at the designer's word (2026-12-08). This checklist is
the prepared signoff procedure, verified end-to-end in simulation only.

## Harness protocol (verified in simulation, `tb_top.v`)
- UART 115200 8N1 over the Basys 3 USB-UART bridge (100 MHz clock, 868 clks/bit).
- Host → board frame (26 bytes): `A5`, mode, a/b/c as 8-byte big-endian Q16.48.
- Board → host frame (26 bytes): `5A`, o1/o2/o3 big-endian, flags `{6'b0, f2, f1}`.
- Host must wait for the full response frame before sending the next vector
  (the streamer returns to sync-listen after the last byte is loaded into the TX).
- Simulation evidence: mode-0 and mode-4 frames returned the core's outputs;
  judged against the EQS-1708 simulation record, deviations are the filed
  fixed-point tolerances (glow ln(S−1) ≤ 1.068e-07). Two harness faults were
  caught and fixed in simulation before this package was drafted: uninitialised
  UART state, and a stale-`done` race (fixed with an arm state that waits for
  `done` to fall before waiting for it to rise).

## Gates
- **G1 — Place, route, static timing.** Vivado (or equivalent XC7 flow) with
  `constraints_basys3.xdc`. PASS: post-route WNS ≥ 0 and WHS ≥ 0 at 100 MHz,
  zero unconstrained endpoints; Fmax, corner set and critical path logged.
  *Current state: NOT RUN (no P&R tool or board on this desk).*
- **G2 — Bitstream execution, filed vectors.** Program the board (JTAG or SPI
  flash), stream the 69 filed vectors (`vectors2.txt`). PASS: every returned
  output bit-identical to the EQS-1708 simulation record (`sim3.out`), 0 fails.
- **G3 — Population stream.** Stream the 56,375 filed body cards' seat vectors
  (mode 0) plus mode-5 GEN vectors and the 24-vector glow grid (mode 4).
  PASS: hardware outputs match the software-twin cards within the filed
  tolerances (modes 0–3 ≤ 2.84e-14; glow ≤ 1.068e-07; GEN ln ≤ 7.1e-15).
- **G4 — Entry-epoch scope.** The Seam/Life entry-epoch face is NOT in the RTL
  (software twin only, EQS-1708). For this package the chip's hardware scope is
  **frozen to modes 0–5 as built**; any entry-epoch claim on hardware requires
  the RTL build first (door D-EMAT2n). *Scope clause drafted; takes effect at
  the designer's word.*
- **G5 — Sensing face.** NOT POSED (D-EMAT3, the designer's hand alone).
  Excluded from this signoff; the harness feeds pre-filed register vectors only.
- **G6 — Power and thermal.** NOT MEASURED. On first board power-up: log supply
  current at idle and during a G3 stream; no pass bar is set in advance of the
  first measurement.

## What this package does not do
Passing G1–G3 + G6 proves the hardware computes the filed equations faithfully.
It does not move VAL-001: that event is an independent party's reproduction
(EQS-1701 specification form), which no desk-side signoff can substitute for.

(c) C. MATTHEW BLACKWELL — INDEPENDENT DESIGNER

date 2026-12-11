@@ -1,0 +1,51 @@
+# ENG/MAT CHIP — HARDWARE-IN-THE-LOOP SIGNOFF CHECKLIST (EQS-1710 package)
+
+Target: Basys 3 / XC7A35T-1CPG236C. Design: `engmat_top.v` (UART vector streamer)
+around `engmat_core3.v` (EQS-1708 microcoded core). Synthesis (yosys manual flow,
+this desk): **7,983 LUT / 1,705 FDRE / 16 DSP48E1 / 666 CARRY4** — fits the XC7A35T.
+Status of every gate below: **NOT RUN** — no board is on this desk; the board
+purchase stands deferred at the designer's word (2026-12-08). This checklist is
+the prepared signoff procedure, verified end-to-end in simulation only.
+
+## Harness protocol (verified in simulation, `tb_top.v`)
+- UART 115200 8N1 over the Basys 3 USB-UART bridge (100 MHz clock, 868 clks/bit).
+- Host → board frame (26 bytes): `A5`, mode, a/b/c as 8-byte big-endian Q16.48.
+- Board → host frame (26 bytes): `5A`, o1/o2/o3 big-endian, flags `{6'b0, f2, f1}`.
+- Host must wait for the full response frame before sending the next vector
+  (the streamer returns to sync-listen after the last byte is loaded into the TX).
+- Simulation evidence: mode-0 and mode-4 frames returned the core's outputs;
+  judged against the EQS-1708 simulation record, deviations are the filed
+  fixed-point tolerances (glow ln(S−1) ≤ 1.068e-07). Two harness faults were
+  caught and fixed in simulation before this package was drafted: uninitialised
+  UART state, and a stale-`done` race (fixed with an arm state that waits for
+  `done` to fall before waiting for it to rise).
+
+## Gates
+- **G1 — Place, route, static timing.** Vivado (or equivalent XC7 flow) with
+  `constraints_basys3.xdc`. PASS: post-route WNS ≥ 0 and WHS ≥ 0 at 100 MHz,
+  zero unconstrained endpoints; Fmax, corner set and critical path logged.
+  *Current state: NOT RUN (no P&R tool or board on this desk).*
+- **G2 — Bitstream execution, filed vectors.** Program the board (JTAG or SPI
+  flash), stream the 69 filed vectors (`vectors2.txt`). PASS: every returned
+  output bit-identical to the EQS-1708 simulation record (`sim3.out`), 0 fails.
+- **G3 — Population stream.** Stream the 56,375 filed body cards' seat vectors
+  (mode 0) plus mode-5 GEN vectors and the 24-vector glow grid (mode 4).
+  PASS: hardware outputs match the software-twin cards within the filed
+  tolerances (modes 0–3 ≤ 2.84e-14; glow ≤ 1.068e-07; GEN ln ≤ 7.1e-15).
+- **G4 — Entry-epoch scope.** The Seam/Life entry-epoch face is NOT in the RTL
+  (software twin only, EQS-1708). For this package the chip's hardware scope is
+  **frozen to modes 0–5 as built**; any entry-epoch claim on hardware requires
+  the RTL build first (door D-EMAT2n). *Scope clause drafted; takes effect at
+  the designer's word.*
+- **G5 — Sensing face.** NOT POSED (D-EMAT3, the designer's hand alone).
+  Excluded from this signoff; the harness feeds pre-filed register vectors only.
+- **G6 — Power and thermal.** NOT MEASURED. On first board power-up: log supply
+  current at idle and during a G3 stream; no pass bar is set in advance of the
+  first measurement.
+
+## What this package does not do
+Passing G1–G3 + G6 proves the hardware computes the filed equations faithfully.
+It does not move VAL-001: that event is an independent party's reproduction
+(EQS-1701 specification form), which no desk-side signoff can substitute for.
+
+(c) C. MATTHEW BLACKWELL — INDEPENDENT DESIGNER

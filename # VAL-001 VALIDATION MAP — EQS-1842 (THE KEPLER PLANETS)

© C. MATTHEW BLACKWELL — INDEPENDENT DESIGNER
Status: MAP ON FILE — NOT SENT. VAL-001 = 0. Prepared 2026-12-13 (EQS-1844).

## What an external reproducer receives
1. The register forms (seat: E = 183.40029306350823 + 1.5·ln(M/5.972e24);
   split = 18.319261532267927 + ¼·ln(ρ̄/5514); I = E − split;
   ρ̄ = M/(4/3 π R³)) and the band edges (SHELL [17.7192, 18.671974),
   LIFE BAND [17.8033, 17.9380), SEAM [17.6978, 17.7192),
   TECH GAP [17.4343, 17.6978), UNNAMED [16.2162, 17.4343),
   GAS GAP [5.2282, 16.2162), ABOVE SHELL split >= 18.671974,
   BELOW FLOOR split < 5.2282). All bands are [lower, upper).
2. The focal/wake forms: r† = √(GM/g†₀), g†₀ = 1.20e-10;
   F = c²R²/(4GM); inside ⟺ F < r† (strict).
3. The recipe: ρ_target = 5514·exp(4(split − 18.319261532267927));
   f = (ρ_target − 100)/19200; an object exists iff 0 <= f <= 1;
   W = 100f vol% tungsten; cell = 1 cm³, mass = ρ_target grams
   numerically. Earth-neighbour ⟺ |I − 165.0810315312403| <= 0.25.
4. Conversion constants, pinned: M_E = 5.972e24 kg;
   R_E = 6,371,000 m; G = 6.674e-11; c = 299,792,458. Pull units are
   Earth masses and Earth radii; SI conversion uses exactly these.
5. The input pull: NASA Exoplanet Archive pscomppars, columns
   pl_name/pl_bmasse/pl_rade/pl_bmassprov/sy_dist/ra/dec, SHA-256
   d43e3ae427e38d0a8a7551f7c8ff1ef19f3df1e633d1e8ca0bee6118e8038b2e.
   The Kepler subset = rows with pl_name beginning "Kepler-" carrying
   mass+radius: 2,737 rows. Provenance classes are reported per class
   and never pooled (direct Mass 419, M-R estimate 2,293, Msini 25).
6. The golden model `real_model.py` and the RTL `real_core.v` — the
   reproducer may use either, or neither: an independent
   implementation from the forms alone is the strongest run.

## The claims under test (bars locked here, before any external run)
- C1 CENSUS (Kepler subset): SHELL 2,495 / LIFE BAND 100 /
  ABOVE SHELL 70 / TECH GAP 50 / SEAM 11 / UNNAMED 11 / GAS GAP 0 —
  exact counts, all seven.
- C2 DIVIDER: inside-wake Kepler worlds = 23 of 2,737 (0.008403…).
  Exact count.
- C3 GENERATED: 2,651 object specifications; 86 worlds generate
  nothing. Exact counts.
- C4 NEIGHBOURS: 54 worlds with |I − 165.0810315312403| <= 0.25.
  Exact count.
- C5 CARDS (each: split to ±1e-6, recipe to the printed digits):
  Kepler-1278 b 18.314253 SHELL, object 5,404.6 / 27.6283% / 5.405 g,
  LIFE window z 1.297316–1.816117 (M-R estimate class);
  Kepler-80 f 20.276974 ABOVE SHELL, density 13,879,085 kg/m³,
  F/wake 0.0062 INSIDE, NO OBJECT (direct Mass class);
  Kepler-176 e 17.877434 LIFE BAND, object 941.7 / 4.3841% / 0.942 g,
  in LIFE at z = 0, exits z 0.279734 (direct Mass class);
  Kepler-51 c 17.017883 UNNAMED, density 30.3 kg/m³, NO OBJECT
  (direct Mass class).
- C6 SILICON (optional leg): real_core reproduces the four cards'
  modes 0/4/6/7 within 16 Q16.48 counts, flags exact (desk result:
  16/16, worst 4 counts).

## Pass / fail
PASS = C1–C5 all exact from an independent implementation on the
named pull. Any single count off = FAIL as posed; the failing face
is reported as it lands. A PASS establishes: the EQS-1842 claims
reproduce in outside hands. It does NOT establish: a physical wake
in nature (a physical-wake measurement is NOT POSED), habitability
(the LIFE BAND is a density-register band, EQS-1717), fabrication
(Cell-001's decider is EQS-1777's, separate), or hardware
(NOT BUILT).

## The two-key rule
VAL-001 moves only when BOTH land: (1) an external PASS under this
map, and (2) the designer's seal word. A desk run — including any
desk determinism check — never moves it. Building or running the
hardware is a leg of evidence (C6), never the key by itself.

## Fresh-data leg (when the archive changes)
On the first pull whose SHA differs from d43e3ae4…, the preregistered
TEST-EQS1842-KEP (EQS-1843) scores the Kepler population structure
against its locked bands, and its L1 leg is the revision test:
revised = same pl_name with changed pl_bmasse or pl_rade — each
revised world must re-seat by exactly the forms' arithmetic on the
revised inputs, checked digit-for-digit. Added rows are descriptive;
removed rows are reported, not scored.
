@@ -1,0 +1,79 @@
+# VAL-001 VALIDATION MAP — EQS-1842 (THE KEPLER PLANETS)
+
+© C. MATTHEW BLACKWELL — INDEPENDENT DESIGNER
+Status: MAP ON FILE — NOT SENT. VAL-001 = 0. Prepared 2026-12-13 (EQS-1844).
+
+## What an external reproducer receives
+1. The register forms (seat: E = 183.40029306350823 + 1.5·ln(M/5.972e24);
+   split = 18.319261532267927 + ¼·ln(ρ̄/5514); I = E − split;
+   ρ̄ = M/(4/3 π R³)) and the band edges (SHELL [17.7192, 18.671974),
+   LIFE BAND [17.8033, 17.9380), SEAM [17.6978, 17.7192),
+   TECH GAP [17.4343, 17.6978), UNNAMED [16.2162, 17.4343),
+   GAS GAP [5.2282, 16.2162), ABOVE SHELL split >= 18.671974,
+   BELOW FLOOR split < 5.2282). All bands are [lower, upper).
+2. The focal/wake forms: r† = √(GM/g†₀), g†₀ = 1.20e-10;
+   F = c²R²/(4GM); inside ⟺ F < r† (strict).
+3. The recipe: ρ_target = 5514·exp(4(split − 18.319261532267927));
+   f = (ρ_target − 100)/19200; an object exists iff 0 <= f <= 1;
+   W = 100f vol% tungsten; cell = 1 cm³, mass = ρ_target grams
+   numerically. Earth-neighbour ⟺ |I − 165.0810315312403| <= 0.25.
+4. Conversion constants, pinned: M_E = 5.972e24 kg;
+   R_E = 6,371,000 m; G = 6.674e-11; c = 299,792,458. Pull units are
+   Earth masses and Earth radii; SI conversion uses exactly these.
+5. The input pull: NASA Exoplanet Archive pscomppars, columns
+   pl_name/pl_bmasse/pl_rade/pl_bmassprov/sy_dist/ra/dec, SHA-256
+   d43e3ae427e38d0a8a7551f7c8ff1ef19f3df1e633d1e8ca0bee6118e8038b2e.
+   The Kepler subset = rows with pl_name beginning "Kepler-" carrying
+   mass+radius: 2,737 rows. Provenance classes are reported per class
+   and never pooled (direct Mass 419, M-R estimate 2,293, Msini 25).
+6. The golden model `real_model.py` and the RTL `real_core.v` — the
+   reproducer may use either, or neither: an independent
+   implementation from the forms alone is the strongest run.
+
+## The claims under test (bars locked here, before any external run)
+- C1 CENSUS (Kepler subset): SHELL 2,495 / LIFE BAND 100 /
+  ABOVE SHELL 70 / TECH GAP 50 / SEAM 11 / UNNAMED 11 / GAS GAP 0 —
+  exact counts, all seven.
+- C2 DIVIDER: inside-wake Kepler worlds = 23 of 2,737 (0.008403…).
+  Exact count.
+- C3 GENERATED: 2,651 object specifications; 86 worlds generate
+  nothing. Exact counts.
+- C4 NEIGHBOURS: 54 worlds with |I − 165.0810315312403| <= 0.25.
+  Exact count.
+- C5 CARDS (each: split to ±1e-6, recipe to the printed digits):
+  Kepler-1278 b 18.314253 SHELL, object 5,404.6 / 27.6283% / 5.405 g,
+  LIFE window z 1.297316–1.816117 (M-R estimate class);
+  Kepler-80 f 20.276974 ABOVE SHELL, density 13,879,085 kg/m³,
+  F/wake 0.0062 INSIDE, NO OBJECT (direct Mass class);
+  Kepler-176 e 17.877434 LIFE BAND, object 941.7 / 4.3841% / 0.942 g,
+  in LIFE at z = 0, exits z 0.279734 (direct Mass class);
+  Kepler-51 c 17.017883 UNNAMED, density 30.3 kg/m³, NO OBJECT
+  (direct Mass class).
+- C6 SILICON (optional leg): real_core reproduces the four cards'
+  modes 0/4/6/7 within 16 Q16.48 counts, flags exact (desk result:
+  16/16, worst 4 counts).
+
+## Pass / fail
+PASS = C1–C5 all exact from an independent implementation on the
+named pull. Any single count off = FAIL as posed; the failing face
+is reported as it lands. A PASS establishes: the EQS-1842 claims
+reproduce in outside hands. It does NOT establish: a physical wake
+in nature (a physical-wake measurement is NOT POSED), habitability
+(the LIFE BAND is a density-register band, EQS-1717), fabrication
+(Cell-001's decider is EQS-1777's, separate), or hardware
+(NOT BUILT).
+
+## The two-key rule
+VAL-001 moves only when BOTH land: (1) an external PASS under this
+map, and (2) the designer's seal word. A desk run — including any
+desk determinism check — never moves it. Building or running the
+hardware is a leg of evidence (C6), never the key by itself.
+
+## Fresh-data leg (when the archive changes)
+On the first pull whose SHA differs from d43e3ae4…, the preregistered
+TEST-EQS1842-KEP (EQS-1843) scores the Kepler population structure
+against its locked bands, and its L1 leg is the revision test:
+revised = same pl_name with changed pl_bmasse or pl_rade — each
+revised world must re-seat by exactly the forms' arithmetic on the
+revised inputs, checked digit-for-digit. Added rows are descriptive;
+removed rows are reported, not scored.

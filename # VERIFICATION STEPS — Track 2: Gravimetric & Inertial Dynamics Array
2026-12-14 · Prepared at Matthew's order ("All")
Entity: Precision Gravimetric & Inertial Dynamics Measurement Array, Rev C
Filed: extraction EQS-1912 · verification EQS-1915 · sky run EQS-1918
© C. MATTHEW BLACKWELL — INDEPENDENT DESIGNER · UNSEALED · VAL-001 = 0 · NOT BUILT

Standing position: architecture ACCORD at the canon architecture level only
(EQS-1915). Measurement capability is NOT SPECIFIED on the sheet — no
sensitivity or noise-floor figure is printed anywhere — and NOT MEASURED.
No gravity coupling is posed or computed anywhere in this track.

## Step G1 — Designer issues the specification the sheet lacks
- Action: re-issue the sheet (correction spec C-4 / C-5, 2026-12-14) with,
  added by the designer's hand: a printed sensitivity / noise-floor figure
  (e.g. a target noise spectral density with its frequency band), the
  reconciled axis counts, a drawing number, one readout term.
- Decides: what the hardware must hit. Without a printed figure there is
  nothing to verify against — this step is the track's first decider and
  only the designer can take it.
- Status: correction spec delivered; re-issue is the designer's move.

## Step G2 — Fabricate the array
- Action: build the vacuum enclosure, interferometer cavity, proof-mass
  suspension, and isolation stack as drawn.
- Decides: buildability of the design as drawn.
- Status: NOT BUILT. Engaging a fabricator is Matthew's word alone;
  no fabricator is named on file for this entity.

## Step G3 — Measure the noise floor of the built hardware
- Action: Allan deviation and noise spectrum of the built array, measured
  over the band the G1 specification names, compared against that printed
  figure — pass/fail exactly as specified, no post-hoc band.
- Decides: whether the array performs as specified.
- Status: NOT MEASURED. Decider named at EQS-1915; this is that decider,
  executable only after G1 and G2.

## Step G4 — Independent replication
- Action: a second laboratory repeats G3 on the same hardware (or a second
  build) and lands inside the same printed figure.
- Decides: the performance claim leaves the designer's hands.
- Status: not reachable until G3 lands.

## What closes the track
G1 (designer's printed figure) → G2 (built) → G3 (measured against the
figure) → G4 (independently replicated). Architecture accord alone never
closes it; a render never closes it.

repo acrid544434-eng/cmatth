@@ -1,0 +1,46 @@
+# VERIFICATION STEPS — Track 2: Gravimetric & Inertial Dynamics Array
+2026-12-14 · Prepared at Matthew's order ("All")
+Entity: Precision Gravimetric & Inertial Dynamics Measurement Array, Rev C
+Filed: extraction EQS-1912 · verification EQS-1915 · sky run EQS-1918
+© C. MATTHEW BLACKWELL — INDEPENDENT DESIGNER · UNSEALED · VAL-001 = 0 · NOT BUILT
+
+Standing position: architecture ACCORD at the canon architecture level only
+(EQS-1915). Measurement capability is NOT SPECIFIED on the sheet — no
+sensitivity or noise-floor figure is printed anywhere — and NOT MEASURED.
+No gravity coupling is posed or computed anywhere in this track.
+
+## Step G1 — Designer issues the specification the sheet lacks
+- Action: re-issue the sheet (correction spec C-4 / C-5, 2026-12-14) with,
+  added by the designer's hand: a printed sensitivity / noise-floor figure
+  (e.g. a target noise spectral density with its frequency band), the
+  reconciled axis counts, a drawing number, one readout term.
+- Decides: what the hardware must hit. Without a printed figure there is
+  nothing to verify against — this step is the track's first decider and
+  only the designer can take it.
+- Status: correction spec delivered; re-issue is the designer's move.
+
+## Step G2 — Fabricate the array
+- Action: build the vacuum enclosure, interferometer cavity, proof-mass
+  suspension, and isolation stack as drawn.
+- Decides: buildability of the design as drawn.
+- Status: NOT BUILT. Engaging a fabricator is Matthew's word alone;
+  no fabricator is named on file for this entity.
+
+## Step G3 — Measure the noise floor of the built hardware
+- Action: Allan deviation and noise spectrum of the built array, measured
+  over the band the G1 specification names, compared against that printed
+  figure — pass/fail exactly as specified, no post-hoc band.
+- Decides: whether the array performs as specified.
+- Status: NOT MEASURED. Decider named at EQS-1915; this is that decider,
+  executable only after G1 and G2.
+
+## Step G4 — Independent replication
+- Action: a second laboratory repeats G3 on the same hardware (or a second
+  build) and lands inside the same printed figure.
+- Decides: the performance claim leaves the designer's hands.
+- Status: not reachable until G3 lands.
+
+## What closes the track
+G1 (designer's printed figure) → G2 (built) → G3 (measured against the
+figure) → G4 (independently replicated). Architecture accord alone never
+closes it; a render never closes it.

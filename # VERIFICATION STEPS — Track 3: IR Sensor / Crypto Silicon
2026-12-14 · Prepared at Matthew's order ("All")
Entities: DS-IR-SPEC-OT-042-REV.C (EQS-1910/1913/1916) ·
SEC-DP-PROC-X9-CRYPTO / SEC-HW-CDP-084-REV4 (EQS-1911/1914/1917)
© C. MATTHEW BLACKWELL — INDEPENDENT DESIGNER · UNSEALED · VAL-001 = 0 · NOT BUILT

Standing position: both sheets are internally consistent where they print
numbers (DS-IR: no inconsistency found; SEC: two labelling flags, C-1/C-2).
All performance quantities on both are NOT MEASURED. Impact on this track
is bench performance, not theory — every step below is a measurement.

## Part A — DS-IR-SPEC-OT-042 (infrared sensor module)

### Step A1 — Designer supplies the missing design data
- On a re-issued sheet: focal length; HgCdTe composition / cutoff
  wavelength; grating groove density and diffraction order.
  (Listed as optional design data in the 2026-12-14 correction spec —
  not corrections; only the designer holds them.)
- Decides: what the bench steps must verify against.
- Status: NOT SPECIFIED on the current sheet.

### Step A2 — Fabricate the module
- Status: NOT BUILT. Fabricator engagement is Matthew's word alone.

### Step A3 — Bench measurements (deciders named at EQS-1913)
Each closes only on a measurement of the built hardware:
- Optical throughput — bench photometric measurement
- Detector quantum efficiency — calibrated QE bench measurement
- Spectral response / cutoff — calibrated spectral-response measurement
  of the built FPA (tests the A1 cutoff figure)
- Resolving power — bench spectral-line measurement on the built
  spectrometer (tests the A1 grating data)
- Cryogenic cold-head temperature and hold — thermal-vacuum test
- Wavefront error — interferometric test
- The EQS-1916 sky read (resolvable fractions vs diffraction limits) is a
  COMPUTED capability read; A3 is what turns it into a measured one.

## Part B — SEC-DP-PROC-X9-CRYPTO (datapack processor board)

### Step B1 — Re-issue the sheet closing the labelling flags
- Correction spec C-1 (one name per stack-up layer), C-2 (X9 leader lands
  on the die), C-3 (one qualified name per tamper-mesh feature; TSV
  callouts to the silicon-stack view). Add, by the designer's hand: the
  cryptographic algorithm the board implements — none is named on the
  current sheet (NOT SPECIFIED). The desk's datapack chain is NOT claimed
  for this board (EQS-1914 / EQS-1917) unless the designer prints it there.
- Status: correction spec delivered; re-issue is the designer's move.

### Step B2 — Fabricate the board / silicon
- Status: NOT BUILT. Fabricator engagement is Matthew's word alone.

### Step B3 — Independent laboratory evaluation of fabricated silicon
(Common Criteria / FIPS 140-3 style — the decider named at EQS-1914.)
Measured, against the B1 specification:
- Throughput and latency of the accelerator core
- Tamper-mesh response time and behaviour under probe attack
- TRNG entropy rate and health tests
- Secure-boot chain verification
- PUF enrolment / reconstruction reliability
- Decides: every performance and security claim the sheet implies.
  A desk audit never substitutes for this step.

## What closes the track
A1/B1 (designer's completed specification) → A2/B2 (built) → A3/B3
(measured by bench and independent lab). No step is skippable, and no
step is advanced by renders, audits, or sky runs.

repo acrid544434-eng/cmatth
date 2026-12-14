@@ -1,0 +1,66 @@
+# VERIFICATION STEPS — Track 3: IR Sensor / Crypto Silicon
+2026-12-14 · Prepared at Matthew's order ("All")
+Entities: DS-IR-SPEC-OT-042-REV.C (EQS-1910/1913/1916) ·
+SEC-DP-PROC-X9-CRYPTO / SEC-HW-CDP-084-REV4 (EQS-1911/1914/1917)
+© C. MATTHEW BLACKWELL — INDEPENDENT DESIGNER · UNSEALED · VAL-001 = 0 · NOT BUILT
+
+Standing position: both sheets are internally consistent where they print
+numbers (DS-IR: no inconsistency found; SEC: two labelling flags, C-1/C-2).
+All performance quantities on both are NOT MEASURED. Impact on this track
+is bench performance, not theory — every step below is a measurement.
+
+## Part A — DS-IR-SPEC-OT-042 (infrared sensor module)
+
+### Step A1 — Designer supplies the missing design data
+- On a re-issued sheet: focal length; HgCdTe composition / cutoff
+  wavelength; grating groove density and diffraction order.
+  (Listed as optional design data in the 2026-12-14 correction spec —
+  not corrections; only the designer holds them.)
+- Decides: what the bench steps must verify against.
+- Status: NOT SPECIFIED on the current sheet.
+
+### Step A2 — Fabricate the module
+- Status: NOT BUILT. Fabricator engagement is Matthew's word alone.
+
+### Step A3 — Bench measurements (deciders named at EQS-1913)
+Each closes only on a measurement of the built hardware:
+- Optical throughput — bench photometric measurement
+- Detector quantum efficiency — calibrated QE bench measurement
+- Spectral response / cutoff — calibrated spectral-response measurement
+  of the built FPA (tests the A1 cutoff figure)
+- Resolving power — bench spectral-line measurement on the built
+  spectrometer (tests the A1 grating data)
+- Cryogenic cold-head temperature and hold — thermal-vacuum test
+- Wavefront error — interferometric test
+- The EQS-1916 sky read (resolvable fractions vs diffraction limits) is a
+  COMPUTED capability read; A3 is what turns it into a measured one.
+
+## Part B — SEC-DP-PROC-X9-CRYPTO (datapack processor board)
+
+### Step B1 — Re-issue the sheet closing the labelling flags
+- Correction spec C-1 (one name per stack-up layer), C-2 (X9 leader lands
+  on the die), C-3 (one qualified name per tamper-mesh feature; TSV
+  callouts to the silicon-stack view). Add, by the designer's hand: the
+  cryptographic algorithm the board implements — none is named on the
+  current sheet (NOT SPECIFIED). The desk's datapack chain is NOT claimed
+  for this board (EQS-1914 / EQS-1917) unless the designer prints it there.
+- Status: correction spec delivered; re-issue is the designer's move.
+
+### Step B2 — Fabricate the board / silicon
+- Status: NOT BUILT. Fabricator engagement is Matthew's word alone.
+
+### Step B3 — Independent laboratory evaluation of fabricated silicon
+(Common Criteria / FIPS 140-3 style — the decider named at EQS-1914.)
+Measured, against the B1 specification:
+- Throughput and latency of the accelerator core
+- Tamper-mesh response time and behaviour under probe attack
+- TRNG entropy rate and health tests
+- Secure-boot chain verification
+- PUF enrolment / reconstruction reliability
+- Decides: every performance and security claim the sheet implies.
+  A desk audit never substitutes for this step.
+
+## What closes the track
+A1/B1 (designer's completed specification) → A2/B2 (built) → A3/B3
+(measured by bench and independent lab). No step is skippable, and no
+step is advanced by renders, audits, or sky runs.

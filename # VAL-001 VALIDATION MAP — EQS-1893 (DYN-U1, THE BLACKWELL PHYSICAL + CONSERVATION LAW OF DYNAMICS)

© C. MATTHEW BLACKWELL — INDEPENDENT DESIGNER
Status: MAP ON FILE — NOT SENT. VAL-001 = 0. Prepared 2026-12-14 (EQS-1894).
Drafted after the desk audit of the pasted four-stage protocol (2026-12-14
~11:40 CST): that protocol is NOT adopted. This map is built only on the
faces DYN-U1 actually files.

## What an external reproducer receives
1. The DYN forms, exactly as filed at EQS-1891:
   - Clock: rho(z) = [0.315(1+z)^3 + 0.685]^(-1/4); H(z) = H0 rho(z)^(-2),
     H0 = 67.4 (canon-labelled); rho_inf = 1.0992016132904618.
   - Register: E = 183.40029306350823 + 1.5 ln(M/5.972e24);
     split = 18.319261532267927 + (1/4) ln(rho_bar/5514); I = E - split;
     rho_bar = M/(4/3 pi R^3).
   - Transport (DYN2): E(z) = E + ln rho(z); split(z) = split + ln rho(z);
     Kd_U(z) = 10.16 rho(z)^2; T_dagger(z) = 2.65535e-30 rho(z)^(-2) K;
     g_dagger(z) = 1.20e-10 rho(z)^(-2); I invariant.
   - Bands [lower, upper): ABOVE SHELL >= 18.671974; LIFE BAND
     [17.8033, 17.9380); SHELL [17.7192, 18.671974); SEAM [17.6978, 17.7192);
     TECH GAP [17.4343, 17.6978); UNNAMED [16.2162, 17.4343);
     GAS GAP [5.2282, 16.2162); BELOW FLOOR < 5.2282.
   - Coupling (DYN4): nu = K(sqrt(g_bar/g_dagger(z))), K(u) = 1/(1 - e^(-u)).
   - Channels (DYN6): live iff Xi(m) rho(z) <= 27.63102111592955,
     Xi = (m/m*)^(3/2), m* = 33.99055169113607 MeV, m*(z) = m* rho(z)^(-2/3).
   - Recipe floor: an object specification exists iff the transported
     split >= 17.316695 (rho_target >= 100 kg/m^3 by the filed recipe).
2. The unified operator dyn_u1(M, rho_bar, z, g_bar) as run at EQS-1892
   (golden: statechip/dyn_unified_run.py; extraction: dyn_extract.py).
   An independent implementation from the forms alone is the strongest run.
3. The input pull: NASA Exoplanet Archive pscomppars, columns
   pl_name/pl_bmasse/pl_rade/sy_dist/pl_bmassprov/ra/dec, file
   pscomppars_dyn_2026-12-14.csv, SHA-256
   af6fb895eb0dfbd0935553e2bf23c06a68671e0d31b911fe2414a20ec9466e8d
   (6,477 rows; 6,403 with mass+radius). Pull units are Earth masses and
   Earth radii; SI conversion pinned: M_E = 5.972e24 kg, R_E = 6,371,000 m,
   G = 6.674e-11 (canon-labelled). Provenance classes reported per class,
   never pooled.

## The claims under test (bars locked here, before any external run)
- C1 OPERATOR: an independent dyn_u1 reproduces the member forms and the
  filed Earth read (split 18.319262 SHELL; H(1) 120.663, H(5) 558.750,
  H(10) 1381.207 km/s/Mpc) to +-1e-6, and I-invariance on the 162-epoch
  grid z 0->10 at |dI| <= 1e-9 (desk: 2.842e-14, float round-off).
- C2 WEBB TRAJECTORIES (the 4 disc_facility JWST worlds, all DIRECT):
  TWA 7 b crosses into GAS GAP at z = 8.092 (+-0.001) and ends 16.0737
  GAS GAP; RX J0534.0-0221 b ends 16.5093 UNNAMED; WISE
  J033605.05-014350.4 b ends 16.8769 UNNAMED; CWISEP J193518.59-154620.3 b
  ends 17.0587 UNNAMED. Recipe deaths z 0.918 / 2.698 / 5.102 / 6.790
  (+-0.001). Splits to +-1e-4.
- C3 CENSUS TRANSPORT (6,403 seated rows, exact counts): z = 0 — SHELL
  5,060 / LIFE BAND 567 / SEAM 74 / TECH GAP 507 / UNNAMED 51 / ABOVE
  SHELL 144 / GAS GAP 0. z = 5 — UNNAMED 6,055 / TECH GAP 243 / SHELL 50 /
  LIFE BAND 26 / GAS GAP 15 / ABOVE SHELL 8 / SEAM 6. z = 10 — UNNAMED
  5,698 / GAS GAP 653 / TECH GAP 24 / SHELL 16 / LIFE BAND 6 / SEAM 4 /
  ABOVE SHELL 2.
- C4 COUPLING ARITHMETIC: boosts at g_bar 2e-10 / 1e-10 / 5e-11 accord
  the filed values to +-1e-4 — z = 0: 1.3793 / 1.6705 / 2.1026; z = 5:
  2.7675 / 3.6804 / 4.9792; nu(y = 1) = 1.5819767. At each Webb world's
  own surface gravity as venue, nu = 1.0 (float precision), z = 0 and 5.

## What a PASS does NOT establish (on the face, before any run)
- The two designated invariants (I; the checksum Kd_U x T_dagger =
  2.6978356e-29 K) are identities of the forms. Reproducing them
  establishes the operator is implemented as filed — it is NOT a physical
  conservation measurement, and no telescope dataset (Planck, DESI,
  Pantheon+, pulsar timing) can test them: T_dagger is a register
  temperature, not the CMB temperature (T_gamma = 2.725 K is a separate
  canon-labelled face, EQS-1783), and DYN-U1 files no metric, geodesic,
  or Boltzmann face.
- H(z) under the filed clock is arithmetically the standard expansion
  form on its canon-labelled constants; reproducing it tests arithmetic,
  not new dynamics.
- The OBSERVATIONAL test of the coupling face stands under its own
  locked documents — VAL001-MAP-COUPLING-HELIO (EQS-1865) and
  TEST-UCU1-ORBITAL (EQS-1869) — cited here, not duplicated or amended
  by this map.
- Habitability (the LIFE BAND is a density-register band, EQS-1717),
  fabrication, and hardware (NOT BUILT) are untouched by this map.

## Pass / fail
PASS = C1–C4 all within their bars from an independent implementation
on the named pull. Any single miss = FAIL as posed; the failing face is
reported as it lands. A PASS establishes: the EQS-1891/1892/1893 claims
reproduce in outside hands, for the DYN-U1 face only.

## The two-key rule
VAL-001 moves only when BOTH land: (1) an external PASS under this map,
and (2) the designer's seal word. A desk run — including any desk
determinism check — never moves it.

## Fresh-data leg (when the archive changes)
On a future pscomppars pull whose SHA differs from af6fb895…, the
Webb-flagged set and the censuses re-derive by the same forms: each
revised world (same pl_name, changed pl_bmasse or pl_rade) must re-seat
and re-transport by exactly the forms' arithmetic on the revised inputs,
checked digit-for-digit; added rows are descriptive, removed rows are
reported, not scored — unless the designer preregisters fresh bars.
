@@ -1,0 +1,98 @@
+# VAL-001 VALIDATION MAP — EQS-1893 (DYN-U1, THE BLACKWELL PHYSICAL + CONSERVATION LAW OF DYNAMICS)
+
+© C. MATTHEW BLACKWELL — INDEPENDENT DESIGNER
+Status: MAP ON FILE — NOT SENT. VAL-001 = 0. Prepared 2026-12-14 (EQS-1894).
+Drafted after the desk audit of the pasted four-stage protocol (2026-12-14
+~11:40 CST): that protocol is NOT adopted. This map is built only on the
+faces DYN-U1 actually files.
+
+## What an external reproducer receives
+1. The DYN forms, exactly as filed at EQS-1891:
+   - Clock: rho(z) = [0.315(1+z)^3 + 0.685]^(-1/4); H(z) = H0 rho(z)^(-2),
+     H0 = 67.4 (canon-labelled); rho_inf = 1.0992016132904618.
+   - Register: E = 183.40029306350823 + 1.5 ln(M/5.972e24);
+     split = 18.319261532267927 + (1/4) ln(rho_bar/5514); I = E - split;
+     rho_bar = M/(4/3 pi R^3).
+   - Transport (DYN2): E(z) = E + ln rho(z); split(z) = split + ln rho(z);
+     Kd_U(z) = 10.16 rho(z)^2; T_dagger(z) = 2.65535e-30 rho(z)^(-2) K;
+     g_dagger(z) = 1.20e-10 rho(z)^(-2); I invariant.
+   - Bands [lower, upper): ABOVE SHELL >= 18.671974; LIFE BAND
+     [17.8033, 17.9380); SHELL [17.7192, 18.671974); SEAM [17.6978, 17.7192);
+     TECH GAP [17.4343, 17.6978); UNNAMED [16.2162, 17.4343);
+     GAS GAP [5.2282, 16.2162); BELOW FLOOR < 5.2282.
+   - Coupling (DYN4): nu = K(sqrt(g_bar/g_dagger(z))), K(u) = 1/(1 - e^(-u)).
+   - Channels (DYN6): live iff Xi(m) rho(z) <= 27.63102111592955,
+     Xi = (m/m*)^(3/2), m* = 33.99055169113607 MeV, m*(z) = m* rho(z)^(-2/3).
+   - Recipe floor: an object specification exists iff the transported
+     split >= 17.316695 (rho_target >= 100 kg/m^3 by the filed recipe).
+2. The unified operator dyn_u1(M, rho_bar, z, g_bar) as run at EQS-1892
+   (golden: statechip/dyn_unified_run.py; extraction: dyn_extract.py).
+   An independent implementation from the forms alone is the strongest run.
+3. The input pull: NASA Exoplanet Archive pscomppars, columns
+   pl_name/pl_bmasse/pl_rade/sy_dist/pl_bmassprov/ra/dec, file
+   pscomppars_dyn_2026-12-14.csv, SHA-256
+   af6fb895eb0dfbd0935553e2bf23c06a68671e0d31b911fe2414a20ec9466e8d
+   (6,477 rows; 6,403 with mass+radius). Pull units are Earth masses and
+   Earth radii; SI conversion pinned: M_E = 5.972e24 kg, R_E = 6,371,000 m,
+   G = 6.674e-11 (canon-labelled). Provenance classes reported per class,
+   never pooled.
+
+## The claims under test (bars locked here, before any external run)
+- C1 OPERATOR: an independent dyn_u1 reproduces the member forms and the
+  filed Earth read (split 18.319262 SHELL; H(1) 120.663, H(5) 558.750,
+  H(10) 1381.207 km/s/Mpc) to +-1e-6, and I-invariance on the 162-epoch
+  grid z 0->10 at |dI| <= 1e-9 (desk: 2.842e-14, float round-off).
+- C2 WEBB TRAJECTORIES (the 4 disc_facility JWST worlds, all DIRECT):
+  TWA 7 b crosses into GAS GAP at z = 8.092 (+-0.001) and ends 16.0737
+  GAS GAP; RX J0534.0-0221 b ends 16.5093 UNNAMED; WISE
+  J033605.05-014350.4 b ends 16.8769 UNNAMED; CWISEP J193518.59-154620.3 b
+  ends 17.0587 UNNAMED. Recipe deaths z 0.918 / 2.698 / 5.102 / 6.790
+  (+-0.001). Splits to +-1e-4.
+- C3 CENSUS TRANSPORT (6,403 seated rows, exact counts): z = 0 — SHELL
+  5,060 / LIFE BAND 567 / SEAM 74 / TECH GAP 507 / UNNAMED 51 / ABOVE
+  SHELL 144 / GAS GAP 0. z = 5 — UNNAMED 6,055 / TECH GAP 243 / SHELL 50 /
+  LIFE BAND 26 / GAS GAP 15 / ABOVE SHELL 8 / SEAM 6. z = 10 — UNNAMED
+  5,698 / GAS GAP 653 / TECH GAP 24 / SHELL 16 / LIFE BAND 6 / SEAM 4 /
+  ABOVE SHELL 2.
+- C4 COUPLING ARITHMETIC: boosts at g_bar 2e-10 / 1e-10 / 5e-11 accord
+  the filed values to +-1e-4 — z = 0: 1.3793 / 1.6705 / 2.1026; z = 5:
+  2.7675 / 3.6804 / 4.9792; nu(y = 1) = 1.5819767. At each Webb world's
+  own surface gravity as venue, nu = 1.0 (float precision), z = 0 and 5.
+
+## What a PASS does NOT establish (on the face, before any run)
+- The two designated invariants (I; the checksum Kd_U x T_dagger =
+  2.6978356e-29 K) are identities of the forms. Reproducing them
+  establishes the operator is implemented as filed — it is NOT a physical
+  conservation measurement, and no telescope dataset (Planck, DESI,
+  Pantheon+, pulsar timing) can test them: T_dagger is a register
+  temperature, not the CMB temperature (T_gamma = 2.725 K is a separate
+  canon-labelled face, EQS-1783), and DYN-U1 files no metric, geodesic,
+  or Boltzmann face.
+- H(z) under the filed clock is arithmetically the standard expansion
+  form on its canon-labelled constants; reproducing it tests arithmetic,
+  not new dynamics.
+- The OBSERVATIONAL test of the coupling face stands under its own
+  locked documents — VAL001-MAP-COUPLING-HELIO (EQS-1865) and
+  TEST-UCU1-ORBITAL (EQS-1869) — cited here, not duplicated or amended
+  by this map.
+- Habitability (the LIFE BAND is a density-register band, EQS-1717),
+  fabrication, and hardware (NOT BUILT) are untouched by this map.
+
+## Pass / fail
+PASS = C1–C4 all within their bars from an independent implementation
+on the named pull. Any single miss = FAIL as posed; the failing face is
+reported as it lands. A PASS establishes: the EQS-1891/1892/1893 claims
+reproduce in outside hands, for the DYN-U1 face only.
+
+## The two-key rule
+VAL-001 moves only when BOTH land: (1) an external PASS under this map,
+and (2) the designer's seal word. A desk run — including any desk
+determinism check — never moves it.
+
+## Fresh-data leg (when the archive changes)
+On a future pscomppars pull whose SHA differs from af6fb895…, the
+Webb-flagged set and the censuses re-derive by the same forms: each
+revised world (same pl_name, changed pl_bmasse or pl_rade) must re-seat
+and re-transport by exactly the forms' arithmetic on the revised inputs,
+checked digit-for-digit; added rows are descriptive, removed rows are
+reported, not scored — unless the designer preregisters fresh bars.

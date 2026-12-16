@@ -1,0 +1,127 @@
+#!/usr/bin/env python3
+"""
+run_all_checks.py - unified verification runner over the FILED Tetrahedron
+Chip tools (EQS-1968/1969/1970/1971). One command:
+
+    python3 ~/workspace/tetra/run_all_checks.py
+
+Runs, in sequence, only tools already on file - nothing here poses,
+designates, seals, or amends any record:
+  1. Parity self-check (control): canonical spec vs itself.
+     Expect exit 0, 60/60 PASS, DEVIATIONS: 0.
+  2. Parity negative control: assessor spec as pasted vs canonical.
+     Expect exit 1, DEVIATIONS: 9 (the filed EQS-1970 result).
+  3. Parametric die (tetra_die.py): geometry recomputed from vertices,
+     STL read back. Expect |deviations| <= 2.842170943040401e-14 and the
+     STL hash unchanged.
+  4. Filed-frame packer (pack_filed_frame.py): 14 frames, explicit paths.
+     Expect filed_frames.hex / manifest hashes unchanged (byte-reproducible).
+  5. RTL drive (drive_filed_frames.py): 14 frames through the filed UART
+     top. Expect ALL ACCORD: True (affine 0 counts; Face C filed envelope).
+
+Every filed input/output is SHA-256 hashed before and after; any change
+fails the run. Writes run_all_checks_summary.json beside this script,
+carrying a SHA-256 over its own canonical content (hash field excluded).
+Exit 0 only if every check accords. NOT FILED as an EQS record; desk tool.
+(c) C. MATTHEW BLACKWELL - INDEPENDENT DESIGNER
+"""
+import hashlib, json, os, subprocess, sys
+
+T = os.path.dirname(os.path.abspath(__file__))
+PY = sys.executable
+
+WATCHED = [
+    "parity/eqs1968_canonical.json", "parity/parity_check.py",
+    "parity/assessor_spec_as_pasted.json",
+    "tetra_die.py", "tetra_die.stl", "tetra_die_results.json",
+    "pack_filed_frame.py", "filed_frames.hex", "filed_frames_manifest.json",
+    "tb_filed_frames.v", "drive_filed_frames.py",
+    "filed_frames_drive_results.json",
+    "tetra_core.v", "hil/tetra_top.v", "engmat_core3.v",
+]
+
+def sha(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(65536), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+def run(cmd):
+    r = subprocess.run(cmd, cwd=T, capture_output=True, text=True)
+    return r.returncode, (r.stdout or "") + (r.stderr or "")
+
+def main():
+    before = {p: sha(os.path.join(T, p)) for p in WATCHED}
+    checks = []
+
+    def check(name, ok, detail):
+        checks.append({"check": name, "accord": bool(ok), "detail": detail})
+        print(f"[{'ACCORD' if ok else 'FAIL'}] {name}: {detail}")
+
+    rc, out = run([PY, "parity/parity_check.py", "parity/eqs1968_canonical.json"])
+    check("parity_self_check",
+          rc == 0 and "PASS: 60" in out and "DEVIATIONS: 0" in out,
+          f"exit {rc}; 60/60 PASS, DEVIATIONS: 0 expected")
+
+    rc, out = run([PY, "parity/parity_check.py",
+                   "parity/assessor_spec_as_pasted.json"])
+    check("parity_negative_control",
+          rc == 1 and "DEVIATIONS: 9" in out,
+          f"exit {rc}; DEVIATIONS: 9 expected (EQS-1970 as filed)")
+
+    rc, out = run([PY, "tetra_die.py"])
+    die = json.load(open(os.path.join(T, "tetra_die_results.json")))
+    worst = max(abs(v) for v in die["deviations"].values())
+    check("parametric_die_stl",
+          rc == 0 and worst <= 2.842170943040401e-14
+          and die["stl_sha256"] == before["tetra_die.stl"],
+          f"exit {rc}; worst |dev| {worst:.3e}; STL read-back volume "
+          f"{die['stl_readback_volume_mm3']!r} mm3, dev "
+          f"{die['stl_readback_dev_vs_filed']:.3e}")
+
+    rc, out = run([PY, "pack_filed_frame.py"])
+    check("filed_frame_packer",
+          rc == 0
+          and sha(os.path.join(T, "filed_frames.hex")) == before["filed_frames.hex"]
+          and sha(os.path.join(T, "filed_frames_manifest.json"))
+              == before["filed_frames_manifest.json"],
+          f"exit {rc}; 14 frames re-packed byte-identical "
+          f"(hex SHA {before['filed_frames.hex'][:8]}...)")
+
+    rc, out = run([PY, "drive_filed_frames.py"])
+    drive = json.load(open(os.path.join(T, "filed_frames_drive_results.json")))
+    check("rtl_drive_filed_top",
+          rc == 0 and drive["all_accord"] and drive["frames_driven"] == 14
+          and "ALL ACCORD: True" in out,
+          f"exit {rc}; {drive['frames_driven']}/14 frames accord through "
+          f"the filed UART top")
+
+    after = {p: sha(os.path.join(T, p)) for p in WATCHED}
+    changed = [p for p in WATCHED if before[p] != after[p]]
+    check("filed_files_unchanged", not changed,
+          f"{len(WATCHED)} filed files hashed before/after; "
+          f"changed: {changed if changed else 'none'}")
+
+    summary = {
+        "tool": "run_all_checks.py (desk tool, NOT FILED as an EQS record)",
+        "covers": "EQS-1968/1969/1970/1971 filed tools only",
+        "status": "UNSEALED; VAL-001 = 0; NOT BUILT; no record amended",
+        "checks": checks,
+        "all_accord": all(c["accord"] for c in checks),
+        "filed_sha256": after,
+        "attribution": "(c) C. MATTHEW BLACKWELL - INDEPENDENT DESIGNER",
+    }
+    canon = json.dumps(summary, sort_keys=True, separators=(",", ":"))
+    summary["summary_sha256"] = hashlib.sha256(canon.encode()).hexdigest()
+    out_path = os.path.join(T, "run_all_checks_summary.json")
+    with open(out_path, "w") as f:
+        json.dump(summary, f, indent=1)
+        f.write("\n")
+    print(f"ALL ACCORD: {summary['all_accord']}")
+    print(f"summary: {out_path}")
+    print(f"summary SHA-256: {summary['summary_sha256']}")
+    return 0 if summary["all_accord"] else 1
+
+if __name__ == "__main__":
+    sys.exit(main())

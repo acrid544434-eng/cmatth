@@ -1,0 +1,57 @@
+{
+  "tool": "run_all_checks.py (desk tool, NOT FILED as an EQS record)",
+  "covers": "EQS-1968/1969/1970/1971 filed tools only",
+  "status": "UNSEALED; VAL-001 = 0; NOT BUILT; no record amended",
+  "checks": [
+    {
+      "check": "parity_self_check",
+      "accord": true,
+      "detail": "exit 0; 60/60 PASS, DEVIATIONS: 0 expected"
+    },
+    {
+      "check": "parity_negative_control",
+      "accord": true,
+      "detail": "exit 1; DEVIATIONS: 9 expected (EQS-1970 as filed)"
+    },
+    {
+      "check": "parametric_die_stl",
+      "accord": true,
+      "detail": "exit 0; worst |dev| 2.842e-14; STL read-back volume 117.85113019775788 mm3, dev -2.842e-14"
+    },
+    {
+      "check": "filed_frame_packer",
+      "accord": true,
+      "detail": "exit 0; 14 frames re-packed byte-identical (hex SHA 99685c5c...)"
+    },
+    {
+      "check": "rtl_drive_filed_top",
+      "accord": true,
+      "detail": "exit 0; 14/14 frames accord through the filed UART top"
+    },
+    {
+      "check": "filed_files_unchanged",
+      "accord": true,
+      "detail": "15 filed files hashed before/after; changed: none"
+    }
+  ],
+  "all_accord": true,
+  "filed_sha256": {
+    "parity/eqs1968_canonical.json": "7f2aa4e7c9c849cad00c1d1ae9f402e3e39d8ec8f01dfd2a2f8286ad8c236731",
+    "parity/parity_check.py": "b8453bbecd28693a4f0377284f2d33816d67a9781aebc1579cd258f4f4eca69e",
+    "parity/assessor_spec_as_pasted.json": "7bf26171db04718979d5f5b2b343b7850f1d27ec3777469946db25d6babde64c",
+    "tetra_die.py": "80082fe9c1f6978fcfb4d685a8f4fba3b98873e7d62b60d564ab7657bafedc29",
+    "tetra_die.stl": "2c4b74bc2c0156bdb476829304b3a826f7c34758304653f91fbbbc25065c5814",
+    "tetra_die_results.json": "03f0b042488492ed4846ab2e650440b532750f27789950e65eb3ba4583327c67",
+    "pack_filed_frame.py": "b6727b65c0d7705e69f2fe33154530d4bff37152f4d83744df5ba361f1823a2a",
+    "filed_frames.hex": "99685c5cf1fc445aacce04a279cbb4533ce1e85149b49101ebce43a0c9f229f2",
+    "filed_frames_manifest.json": "7438d7b8bd6c4c67e996fcfced2e355d62e72bb58a15716d64893664d807508d",
+    "tb_filed_frames.v": "160b5a60db23eb1416366b11025d13e7f2d74bb1118494d90d546500453eca84",
+    "drive_filed_frames.py": "a7f4626a893ed272df556f61970153abd20c7120aea7e8473968d10ecbdefdd9",
+    "filed_frames_drive_results.json": "9d6ea53ef9ccfbb4ef59d95dfa25094b081278834a14e8b11b3c74991c928264",
+    "tetra_core.v": "8abc4b6a71a4ef2b0aea1df1d70c8b3624b254c8116d46a30d940083dd45aac9",
+    "hil/tetra_top.v": "3249db10143782bb2b317daa13a24f31f24f38af0062061ccdd15382ab3b9194",
+    "engmat_core3.v": "791a13e11c3388d494f08e481c03200f0ade81ed0a55c2c375e3ec6112773a75"
+  },
+  "attribution": "(c) C. MATTHEW BLACKWELL - INDEPENDENT DESIGNER",
+  "summary_sha256": "3e6b152100f695752628bfcb6374c455cb1495269c31b451f7057d247a0208ea"
+}

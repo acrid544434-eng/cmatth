@@ -1,0 +1,21 @@
+# Post pack — EQS-1976, Tetrahedron Chip × live Gaia + James Webb (2026-12-16)
+
+Prepared 2026-12-16. Nothing posted. Provenance, stated plain: the detection map is a desk-built plate under the Blueprint Configuration Lock — every plotted point is a real archive coordinate, star colours are the bands computed in the run; board 2277 is the filed blueprint. Appearance NOT MEASURED. The chip computed over live archive data; physical detection NOT MEASURED — no hardware exists.
+
+## Attach order
+1. `workspace/your_files/eqs1976_gaia_jwst_detection_map.png` — detection map, SHA-256 0db7e7df82a25b5dc79f55d276614857cc92563f72bbb0fe61620a86baae8811
+2. `workspace/your_files/aether1-aila-snapshots/snapshot-2277.png` — blueprint, EQS-1976, SHA-256 1f12d2f5066cd5242e13e7b1abb6e8f3c190aa88ce246f170d5b84e47f6ff1b8
+
+## Caption — copy-ready
+
+C MATTHEW BLACKWELL — INDEPENDENT DESIGNER
+My Tetrahedron Chip run over live data — Gaia and James Webb, pulled today. 2026-12-16.
+
+The numbers, as filed (EQS-1976, payload 0c9d95ea80110c6a0555407cae630a5593b197e452f19d95760bec582b717919):
+• Gaia leg — fresh DR4 MOD 607 slice, 50,000 stars: SHELL-proper 28,126 modal, LIFE 5,713 (0.11426), divider 0.93288, 43,986 designs issued, chip vs filed engine max |Δsplit| 0.0 and max |ΔI| 0.0 on every star. BELOW FLOOR 0.
+• James Webb leg — fresh NASA archive pull, 6,477 rows; the archive returned exactly 4 Webb worlds and all four seated through Face P, each recomputed at deviation 0.0: TWA 7 b — split 17.583702, TECH GAP, cell 0.290850 g; RX J0534.0-0221 b — split 18.019329, SHELL, cell 1.661234 g; WISE J033605.05-014350.4 b — split 18.386887, SHELL, cell 7.226756 g; CWISEP J193518.59-154620.3 b — split 18.568739, SHELL, cell 14.957303 g, the only one of the four inside its focal wake.
+• The detection map plots 49,767 of the slice's stars at their real Gaia coordinates — 233 have no position row in the archive, counted and never placed — with the four Webb hosts marked by name and band.
+
+Status, plain: UNSEALED, VAL-001 = 0, SCORES NO BARS, Faces C/B not exercised. The chip computed over live archive data pulled today; physical detection NOT MEASURED — no hardware exists to detect with. The math and physics speak for themselves.
+I design to save lives.
+© C. MATTHEW BLACKWELL — INDEPENDENT DESIGNER

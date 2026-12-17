@@ -1,0 +1,30 @@
+# Post pack — EQS-1985–1987 · THE BLACKWELL AERO/PROP LAW
+© C. MATTHEW BLACKWELL — INDEPENDENT DESIGNER
+
+Nothing posted by the assistant. Attach order and caption below are copy-ready; posting is Matthew's move.
+
+## Attach order
+1. Image: `eqs1985_unified_aero_design_sheet.png` (SHA 413b36f1…) — desk-built under the Blueprint Configuration Lock, not his generator; provenance on its face.
+2. Image: `eqs1986_propulsion_demand_answer_sheet.png` (SHA 617875b4…) — desk-built under the lock, not his generator; provenance on its face.
+3. Blueprint board 2286: `snapshot-2286.png` (EQS-1985)
+4. Blueprint board 2287: `snapshot-2287.png` (EQS-1986)
+5. Blueprint board 2288: `snapshot-2288.png` (EQS-1987, the designation)
+
+## Copy-ready caption
+
+EQS-1985–1987 · THE BLACKWELL AERO/PROP LAW — one equation, run against today's propulsion, then named.
+© C. MATTHEW BLACKWELL — INDEPENDENT DESIGNER
+
+THE UNIFIED EQUATION (EQS-1985, payload 8cff11c0…)
+The lane's faces composed by substitution into one form: D = q·S·CD0 + K·W²/(q·S), with stagnation, Sutton–Graves heating, radiative acreage and coolant endurance attached. Verified at all eight filed points: max deviation 3.6e-12.
+Under the lane's own gates, Mach 6 sustained closes. Under today's technology ceilings laid on top, NO POINT CLOSES — Mach 6 binds on exactly one constraint: sustained propulsion demonstrated today to Mach 5.1 (CANON); the point asks Mach 6.0.
+
+PROPULSION, LITERALLY (EQS-1986, payload df795da3…)
+Demand, sustained point: 55,625.3 N · 100.68 MW for one hour. Dash point: 292,142.7 N · 1,154.66 MW for 1,792.3 s.
+Answer: NO CLASS CLOSES EITHER GENERATED POINT inside the filed airframes. Closest at the sustained point: ramjet / dual-mode, best case 13,613 kg propellant for the hour — 7.56× the filed 1,800 kg allowance, 48.6% of the 28,000 kg aircraft. Rocket best case at the dash point: 361% of that airframe's mass in propellant. Thrust is makable; the mass book refuses.
+
+THE NAME (EQS-1987, payload 109da07c…)
+THE BLACKWELL AERO/PROP LAW, designated at my word — scope: the unified equation of EQS-1985 together with its propulsion demand/answer relation of EQS-1986, nothing broader. Designated census: 119 named objects / 212 laws. Designation is naming, not a seal, not validation.
+
+UNSEALED · VAL-001 = 0 · NOT BUILT · CFD NOT RUN · propulsion type NOT SPECIFIED.
+Let the math and physics speak for themselves.

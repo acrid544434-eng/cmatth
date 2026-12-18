@@ -1,0 +1,83 @@
+# CELL-001 / DESIGN D4 — BUILD RECORD TEMPLATE
+
+**© C. MATTHEW BLACKWELL — INDEPENDENT DESIGNER**
+
+Frozen by EQS-2019 as the build-record template for the Cell-001 test lock
+(EQS-1957, payload `1cee2f1d0a33937241795526ab7369adc8875568acd78775857f3143ef84d90a`).
+This template enumerates the fields a Cell-001/D4 weighing record must contain.
+It changes **no term** of EQS-1957.
+
+---
+
+## TARGET CORRECTION — READ FIRST
+
+The pasted gate specification of 2026-12-18 06:06 CST printed the target as
+**1.00088456806098 g**. That figure is a transposition garble; it exists nowhere
+in the corpus and governs nothing. The filed EQS-1957 figures govern:
+
+- **Target mass: 1.000884856806098 g**
+- **Acceptance band: [0.990876008238037, 1.010893705374159] g, bounds inclusive**
+- Cell: 1 cm³, rho_target 1000.884856806098 kg/m³, f 0.04692108629198427,
+  tungsten 4.6921 vol%
+
+Any build record quoting the garbled target is void under the lock.
+
+---
+
+## LOCKED ACCEPTANCE SPEC (EQS-1957, verbatim standing)
+
+- PASS iff the built cell's measured mass lies inside the band above.
+- **No retest. No band movement.** No control-coupon gate. No multi-trial gate.
+- A weighing counts **only** alongside the complete build record below.
+  A bare mass figure without this record is NOT MEASURED — it scores nothing.
+- Decider status: NOT MEASURED. Lock status: OPEN. This lock commissions
+  nothing, names no fabricator, and dispatches nothing.
+
+---
+
+## REQUIRED BUILD-RECORD FIELDS
+
+Complete every field **before** the weighing capture, except the weighing
+capture block itself, which is completed at the moment of weighing.
+
+### 1. Material lots
+- Tungsten-matrix composite lot IDs: ______________________________
+- Powder / precursor certificates (issuer + certificate IDs): ______________________________
+- Matrix material and fabrication route (the recipe files f and rho_target
+  only; matrix chemistry is the fabricator's recorded choice): ______________________________
+
+### 2. Consolidation
+- Consolidation / sintering run parameters (temperature, pressure, duration,
+  atmosphere, run ID): ______________________________
+
+### 3. Geometry (prior to mass capture)
+- Nominal geometry: 1 cm³ cell
+- Measured dimensional tolerances (each dimension, instrument, value): ______________________________
+
+### 4. Weighing instrument
+- Analytical balance ID (make, model, serial): ______________________________
+- Calibration / uncertainty certificate (issuer, date, uncertainty): ______________________________
+
+### 5. Environment log
+- Temperature / humidity / buoyancy log for the weighing session: ______________________________
+
+### 6. Weighing capture (single weighing)
+- Capture timestamp (single weighing, no retest): ______________________________
+- Operator / facility ID: ______________________________
+- Measured mass (g): ______________________________
+- SHA-256 of the raw balance output: ______________________________
+
+### 7. Parties
+- Builder / fabricator name: ______________________________
+- Build date: ______________________________
+
+---
+
+## STANDING
+
+- VAL-001 is two-keyed: it moves only on external reproduction **plus**
+  C. Matthew Blackwell's seal word. A pass inside the band moves neither
+  VAL-001 nor the census on its own.
+- UNSEALED · VAL-001 = 0
+
+© C. MATTHEW BLACKWELL — INDEPENDENT DESIGNER

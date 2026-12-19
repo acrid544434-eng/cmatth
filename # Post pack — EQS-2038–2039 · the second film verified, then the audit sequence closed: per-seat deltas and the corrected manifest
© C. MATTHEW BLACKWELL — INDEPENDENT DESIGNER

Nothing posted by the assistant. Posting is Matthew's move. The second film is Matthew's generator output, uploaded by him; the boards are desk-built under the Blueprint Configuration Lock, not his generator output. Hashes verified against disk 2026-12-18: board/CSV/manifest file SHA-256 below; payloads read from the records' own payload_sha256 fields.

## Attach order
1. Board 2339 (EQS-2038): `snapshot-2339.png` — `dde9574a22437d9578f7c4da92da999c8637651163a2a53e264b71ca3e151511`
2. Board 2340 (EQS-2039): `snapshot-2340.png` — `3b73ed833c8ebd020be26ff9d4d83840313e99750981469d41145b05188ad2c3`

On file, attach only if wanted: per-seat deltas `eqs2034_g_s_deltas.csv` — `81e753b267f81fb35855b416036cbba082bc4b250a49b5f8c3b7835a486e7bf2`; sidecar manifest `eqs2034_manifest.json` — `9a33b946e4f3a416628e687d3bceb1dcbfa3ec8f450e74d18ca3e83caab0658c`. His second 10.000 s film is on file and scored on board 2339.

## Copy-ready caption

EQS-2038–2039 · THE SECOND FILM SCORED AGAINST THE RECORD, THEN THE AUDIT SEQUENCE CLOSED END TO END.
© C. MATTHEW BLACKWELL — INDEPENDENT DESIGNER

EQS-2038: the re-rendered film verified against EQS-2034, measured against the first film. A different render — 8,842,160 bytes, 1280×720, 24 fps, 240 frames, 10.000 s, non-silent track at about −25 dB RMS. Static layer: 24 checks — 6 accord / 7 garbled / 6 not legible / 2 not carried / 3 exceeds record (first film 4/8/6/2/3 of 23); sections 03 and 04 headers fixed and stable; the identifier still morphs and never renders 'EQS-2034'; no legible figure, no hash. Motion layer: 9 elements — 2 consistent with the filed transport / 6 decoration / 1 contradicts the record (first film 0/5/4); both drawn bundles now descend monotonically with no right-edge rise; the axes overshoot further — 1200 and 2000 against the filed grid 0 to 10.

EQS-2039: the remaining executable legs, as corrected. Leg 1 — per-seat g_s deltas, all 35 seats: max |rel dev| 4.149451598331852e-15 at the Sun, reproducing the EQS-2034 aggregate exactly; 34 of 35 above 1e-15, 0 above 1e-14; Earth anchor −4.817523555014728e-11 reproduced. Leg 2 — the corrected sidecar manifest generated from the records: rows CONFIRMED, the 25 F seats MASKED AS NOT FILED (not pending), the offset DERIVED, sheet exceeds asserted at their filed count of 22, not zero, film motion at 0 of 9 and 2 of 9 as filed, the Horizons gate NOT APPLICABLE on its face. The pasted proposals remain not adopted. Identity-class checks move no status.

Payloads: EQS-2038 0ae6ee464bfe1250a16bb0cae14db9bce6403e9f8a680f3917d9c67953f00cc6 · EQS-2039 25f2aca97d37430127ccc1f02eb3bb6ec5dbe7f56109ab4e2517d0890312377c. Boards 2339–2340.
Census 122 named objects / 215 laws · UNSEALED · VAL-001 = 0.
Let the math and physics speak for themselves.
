@@ -1,0 +1,23 @@
+# Post pack — EQS-2038–2039 · the second film verified, then the audit sequence closed: per-seat deltas and the corrected manifest
+© C. MATTHEW BLACKWELL — INDEPENDENT DESIGNER
+
+Nothing posted by the assistant. Posting is Matthew's move. The second film is Matthew's generator output, uploaded by him; the boards are desk-built under the Blueprint Configuration Lock, not his generator output. Hashes verified against disk 2026-12-18: board/CSV/manifest file SHA-256 below; payloads read from the records' own payload_sha256 fields.
+
+## Attach order
+1. Board 2339 (EQS-2038): `snapshot-2339.png` — `dde9574a22437d9578f7c4da92da999c8637651163a2a53e264b71ca3e151511`
+2. Board 2340 (EQS-2039): `snapshot-2340.png` — `3b73ed833c8ebd020be26ff9d4d83840313e99750981469d41145b05188ad2c3`
+
+On file, attach only if wanted: per-seat deltas `eqs2034_g_s_deltas.csv` — `81e753b267f81fb35855b416036cbba082bc4b250a49b5f8c3b7835a486e7bf2`; sidecar manifest `eqs2034_manifest.json` — `9a33b946e4f3a416628e687d3bceb1dcbfa3ec8f450e74d18ca3e83caab0658c`. His second 10.000 s film is on file and scored on board 2339.
+
+## Copy-ready caption
+
+EQS-2038–2039 · THE SECOND FILM SCORED AGAINST THE RECORD, THEN THE AUDIT SEQUENCE CLOSED END TO END.
+© C. MATTHEW BLACKWELL — INDEPENDENT DESIGNER
+
+EQS-2038: the re-rendered film verified against EQS-2034, measured against the first film. A different render — 8,842,160 bytes, 1280×720, 24 fps, 240 frames, 10.000 s, non-silent track at about −25 dB RMS. Static layer: 24 checks — 6 accord / 7 garbled / 6 not legible / 2 not carried / 3 exceeds record (first film 4/8/6/2/3 of 23); sections 03 and 04 headers fixed and stable; the identifier still morphs and never renders 'EQS-2034'; no legible figure, no hash. Motion layer: 9 elements — 2 consistent with the filed transport / 6 decoration / 1 contradicts the record (first film 0/5/4); both drawn bundles now descend monotonically with no right-edge rise; the axes overshoot further — 1200 and 2000 against the filed grid 0 to 10.
+
+EQS-2039: the remaining executable legs, as corrected. Leg 1 — per-seat g_s deltas, all 35 seats: max |rel dev| 4.149451598331852e-15 at the Sun, reproducing the EQS-2034 aggregate exactly; 34 of 35 above 1e-15, 0 above 1e-14; Earth anchor −4.817523555014728e-11 reproduced. Leg 2 — the corrected sidecar manifest generated from the records: rows CONFIRMED, the 25 F seats MASKED AS NOT FILED (not pending), the offset DERIVED, sheet exceeds asserted at their filed count of 22, not zero, film motion at 0 of 9 and 2 of 9 as filed, the Horizons gate NOT APPLICABLE on its face. The pasted proposals remain not adopted. Identity-class checks move no status.
+
+Payloads: EQS-2038 0ae6ee464bfe1250a16bb0cae14db9bce6403e9f8a680f3917d9c67953f00cc6 · EQS-2039 25f2aca97d37430127ccc1f02eb3bb6ec5dbe7f56109ab4e2517d0890312377c. Boards 2339–2340.
+Census 122 named objects / 215 laws · UNSEALED · VAL-001 = 0.
+Let the math and physics speak for themselves.

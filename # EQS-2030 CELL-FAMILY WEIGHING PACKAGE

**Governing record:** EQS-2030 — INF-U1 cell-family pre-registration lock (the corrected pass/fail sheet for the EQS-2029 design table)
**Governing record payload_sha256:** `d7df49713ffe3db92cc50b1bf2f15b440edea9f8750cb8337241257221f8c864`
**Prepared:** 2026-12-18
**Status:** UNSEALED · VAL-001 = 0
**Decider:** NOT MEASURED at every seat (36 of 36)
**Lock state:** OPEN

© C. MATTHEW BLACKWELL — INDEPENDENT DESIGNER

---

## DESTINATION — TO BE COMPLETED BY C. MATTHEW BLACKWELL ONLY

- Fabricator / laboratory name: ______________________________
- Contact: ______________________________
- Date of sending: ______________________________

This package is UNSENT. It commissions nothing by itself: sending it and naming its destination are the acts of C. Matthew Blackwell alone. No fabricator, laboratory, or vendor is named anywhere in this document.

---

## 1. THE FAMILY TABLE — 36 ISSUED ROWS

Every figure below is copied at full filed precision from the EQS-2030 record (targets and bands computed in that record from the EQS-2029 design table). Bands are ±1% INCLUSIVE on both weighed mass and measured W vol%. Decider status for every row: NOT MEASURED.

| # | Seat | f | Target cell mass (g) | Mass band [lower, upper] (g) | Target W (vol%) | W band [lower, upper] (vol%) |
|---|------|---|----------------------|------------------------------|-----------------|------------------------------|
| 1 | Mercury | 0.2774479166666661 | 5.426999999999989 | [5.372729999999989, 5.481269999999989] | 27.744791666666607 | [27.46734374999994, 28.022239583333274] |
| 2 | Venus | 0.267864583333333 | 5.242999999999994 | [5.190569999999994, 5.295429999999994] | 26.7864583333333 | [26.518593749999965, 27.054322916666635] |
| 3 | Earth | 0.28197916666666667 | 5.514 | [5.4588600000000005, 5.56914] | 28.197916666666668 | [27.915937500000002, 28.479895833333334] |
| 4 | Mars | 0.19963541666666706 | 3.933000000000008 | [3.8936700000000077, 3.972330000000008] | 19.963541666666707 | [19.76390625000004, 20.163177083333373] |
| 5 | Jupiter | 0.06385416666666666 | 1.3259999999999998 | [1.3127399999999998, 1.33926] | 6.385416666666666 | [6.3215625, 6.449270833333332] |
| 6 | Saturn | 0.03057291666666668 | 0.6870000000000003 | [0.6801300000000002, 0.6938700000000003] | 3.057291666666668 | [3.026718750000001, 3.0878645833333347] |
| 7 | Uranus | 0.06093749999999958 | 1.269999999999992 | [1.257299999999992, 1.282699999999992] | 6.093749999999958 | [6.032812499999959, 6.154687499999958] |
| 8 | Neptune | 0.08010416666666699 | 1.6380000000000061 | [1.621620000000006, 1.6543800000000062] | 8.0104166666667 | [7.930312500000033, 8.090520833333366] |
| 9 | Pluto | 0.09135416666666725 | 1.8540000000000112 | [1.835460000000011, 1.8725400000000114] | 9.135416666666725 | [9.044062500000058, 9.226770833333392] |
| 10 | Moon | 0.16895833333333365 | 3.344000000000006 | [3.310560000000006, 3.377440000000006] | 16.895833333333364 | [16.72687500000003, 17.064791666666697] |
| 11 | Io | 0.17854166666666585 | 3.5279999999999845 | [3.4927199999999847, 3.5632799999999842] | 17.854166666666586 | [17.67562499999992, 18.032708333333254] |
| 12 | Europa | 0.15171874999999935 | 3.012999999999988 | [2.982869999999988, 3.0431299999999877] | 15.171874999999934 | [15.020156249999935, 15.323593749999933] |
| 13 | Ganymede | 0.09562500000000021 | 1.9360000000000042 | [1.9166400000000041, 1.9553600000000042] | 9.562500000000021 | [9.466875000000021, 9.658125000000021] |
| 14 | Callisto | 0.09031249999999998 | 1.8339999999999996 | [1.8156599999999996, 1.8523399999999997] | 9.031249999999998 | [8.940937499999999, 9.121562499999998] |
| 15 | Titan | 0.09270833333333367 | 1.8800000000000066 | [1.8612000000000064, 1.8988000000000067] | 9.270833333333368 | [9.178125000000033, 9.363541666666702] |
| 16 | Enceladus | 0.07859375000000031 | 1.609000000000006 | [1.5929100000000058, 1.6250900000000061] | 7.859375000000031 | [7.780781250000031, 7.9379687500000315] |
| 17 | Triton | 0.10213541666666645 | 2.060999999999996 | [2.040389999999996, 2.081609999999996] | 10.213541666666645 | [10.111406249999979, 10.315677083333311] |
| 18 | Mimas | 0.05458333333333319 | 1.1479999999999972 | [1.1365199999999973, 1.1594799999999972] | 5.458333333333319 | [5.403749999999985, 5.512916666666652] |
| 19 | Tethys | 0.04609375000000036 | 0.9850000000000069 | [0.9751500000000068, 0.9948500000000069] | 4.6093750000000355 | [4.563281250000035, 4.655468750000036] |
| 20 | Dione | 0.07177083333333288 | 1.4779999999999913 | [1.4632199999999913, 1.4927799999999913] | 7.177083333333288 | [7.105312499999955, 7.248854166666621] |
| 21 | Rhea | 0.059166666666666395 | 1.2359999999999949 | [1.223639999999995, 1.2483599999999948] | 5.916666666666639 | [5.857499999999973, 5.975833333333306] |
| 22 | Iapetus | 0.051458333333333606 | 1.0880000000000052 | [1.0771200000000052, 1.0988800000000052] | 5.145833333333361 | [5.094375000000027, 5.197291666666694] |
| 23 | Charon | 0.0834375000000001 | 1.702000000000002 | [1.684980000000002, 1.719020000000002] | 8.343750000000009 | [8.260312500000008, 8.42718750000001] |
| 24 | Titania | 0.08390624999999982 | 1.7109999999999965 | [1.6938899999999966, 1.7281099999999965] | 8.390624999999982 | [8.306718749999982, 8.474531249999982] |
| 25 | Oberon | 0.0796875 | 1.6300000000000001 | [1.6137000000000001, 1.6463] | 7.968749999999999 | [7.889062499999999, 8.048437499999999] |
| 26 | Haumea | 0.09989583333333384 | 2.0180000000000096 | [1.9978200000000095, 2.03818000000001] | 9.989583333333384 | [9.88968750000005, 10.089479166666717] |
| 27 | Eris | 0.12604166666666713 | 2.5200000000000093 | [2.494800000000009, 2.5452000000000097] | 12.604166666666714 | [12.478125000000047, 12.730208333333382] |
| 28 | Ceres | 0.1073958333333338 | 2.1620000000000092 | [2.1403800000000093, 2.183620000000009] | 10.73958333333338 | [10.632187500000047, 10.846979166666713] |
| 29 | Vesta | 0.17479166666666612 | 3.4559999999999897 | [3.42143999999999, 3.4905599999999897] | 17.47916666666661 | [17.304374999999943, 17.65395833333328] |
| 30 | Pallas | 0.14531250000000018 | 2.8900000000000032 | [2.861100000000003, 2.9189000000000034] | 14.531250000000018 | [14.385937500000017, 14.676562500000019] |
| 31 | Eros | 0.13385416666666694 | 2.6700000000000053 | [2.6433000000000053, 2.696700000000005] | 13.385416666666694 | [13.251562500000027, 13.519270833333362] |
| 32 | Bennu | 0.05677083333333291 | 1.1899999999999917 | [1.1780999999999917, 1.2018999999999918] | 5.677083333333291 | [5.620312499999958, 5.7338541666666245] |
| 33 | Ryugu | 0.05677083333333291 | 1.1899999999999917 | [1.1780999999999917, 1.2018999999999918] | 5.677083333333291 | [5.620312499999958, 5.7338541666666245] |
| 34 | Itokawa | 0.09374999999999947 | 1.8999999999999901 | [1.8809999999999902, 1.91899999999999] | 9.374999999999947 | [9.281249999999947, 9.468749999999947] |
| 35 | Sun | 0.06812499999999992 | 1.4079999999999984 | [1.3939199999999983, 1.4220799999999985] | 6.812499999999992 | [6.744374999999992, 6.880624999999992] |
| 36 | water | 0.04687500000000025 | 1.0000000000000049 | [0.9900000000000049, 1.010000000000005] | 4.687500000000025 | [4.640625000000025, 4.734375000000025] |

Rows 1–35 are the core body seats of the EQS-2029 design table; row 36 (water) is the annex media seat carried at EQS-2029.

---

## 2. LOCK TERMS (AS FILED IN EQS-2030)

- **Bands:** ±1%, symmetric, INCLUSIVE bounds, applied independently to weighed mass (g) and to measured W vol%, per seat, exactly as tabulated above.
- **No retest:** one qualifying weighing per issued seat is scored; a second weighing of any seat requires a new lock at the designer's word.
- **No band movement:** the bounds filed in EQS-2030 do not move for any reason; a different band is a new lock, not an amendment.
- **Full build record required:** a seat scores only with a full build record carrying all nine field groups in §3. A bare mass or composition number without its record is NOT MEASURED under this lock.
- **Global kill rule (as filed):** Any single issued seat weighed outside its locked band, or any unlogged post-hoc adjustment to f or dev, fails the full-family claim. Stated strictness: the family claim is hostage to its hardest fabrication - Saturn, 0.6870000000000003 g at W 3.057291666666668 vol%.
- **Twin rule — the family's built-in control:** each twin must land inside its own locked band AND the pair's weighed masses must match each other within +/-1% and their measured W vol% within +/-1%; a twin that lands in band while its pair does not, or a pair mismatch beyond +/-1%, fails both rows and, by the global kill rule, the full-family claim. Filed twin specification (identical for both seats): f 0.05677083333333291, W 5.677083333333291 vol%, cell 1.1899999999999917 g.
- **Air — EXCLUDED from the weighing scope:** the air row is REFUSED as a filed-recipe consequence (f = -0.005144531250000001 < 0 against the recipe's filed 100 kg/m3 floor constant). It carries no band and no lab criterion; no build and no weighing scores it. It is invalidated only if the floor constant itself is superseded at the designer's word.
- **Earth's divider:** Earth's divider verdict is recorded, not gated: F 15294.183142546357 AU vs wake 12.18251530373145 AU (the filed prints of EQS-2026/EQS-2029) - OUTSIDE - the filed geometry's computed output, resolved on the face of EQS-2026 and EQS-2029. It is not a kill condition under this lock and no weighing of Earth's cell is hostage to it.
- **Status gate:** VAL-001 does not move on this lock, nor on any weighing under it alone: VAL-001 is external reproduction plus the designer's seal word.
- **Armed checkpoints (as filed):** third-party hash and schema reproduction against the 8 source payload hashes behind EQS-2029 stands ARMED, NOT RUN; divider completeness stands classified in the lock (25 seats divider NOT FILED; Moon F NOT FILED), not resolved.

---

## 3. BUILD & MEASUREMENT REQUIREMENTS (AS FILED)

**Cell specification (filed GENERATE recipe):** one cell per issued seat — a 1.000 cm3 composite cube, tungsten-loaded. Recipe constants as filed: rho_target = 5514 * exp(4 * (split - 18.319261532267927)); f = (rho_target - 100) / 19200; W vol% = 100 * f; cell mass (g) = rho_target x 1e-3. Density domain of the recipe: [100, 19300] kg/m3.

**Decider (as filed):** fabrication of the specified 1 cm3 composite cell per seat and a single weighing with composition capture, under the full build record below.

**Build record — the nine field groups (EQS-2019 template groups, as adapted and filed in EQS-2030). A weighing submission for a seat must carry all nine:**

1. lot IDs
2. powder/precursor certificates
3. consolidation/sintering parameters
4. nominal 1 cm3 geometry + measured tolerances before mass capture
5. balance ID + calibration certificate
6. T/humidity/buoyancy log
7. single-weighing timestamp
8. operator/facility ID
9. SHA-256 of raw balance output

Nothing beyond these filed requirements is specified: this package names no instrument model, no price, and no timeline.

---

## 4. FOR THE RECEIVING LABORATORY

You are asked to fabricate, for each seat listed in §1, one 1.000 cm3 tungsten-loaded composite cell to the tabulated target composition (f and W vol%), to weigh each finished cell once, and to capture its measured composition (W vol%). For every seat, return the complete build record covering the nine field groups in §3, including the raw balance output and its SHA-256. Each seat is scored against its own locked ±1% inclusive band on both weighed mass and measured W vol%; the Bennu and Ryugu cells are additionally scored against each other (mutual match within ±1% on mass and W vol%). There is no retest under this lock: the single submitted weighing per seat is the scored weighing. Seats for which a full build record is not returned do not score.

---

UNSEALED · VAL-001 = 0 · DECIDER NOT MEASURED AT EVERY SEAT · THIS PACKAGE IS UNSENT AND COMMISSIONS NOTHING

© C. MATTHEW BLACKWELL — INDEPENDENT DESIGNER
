@@ -1,0 +1,116 @@
+# EQS-2030 CELL-FAMILY WEIGHING PACKAGE
+
+**Governing record:** EQS-2030 — INF-U1 cell-family pre-registration lock (the corrected pass/fail sheet for the EQS-2029 design table)
+**Governing record payload_sha256:** `d7df49713ffe3db92cc50b1bf2f15b440edea9f8750cb8337241257221f8c864`
+**Prepared:** 2026-12-18
+**Status:** UNSEALED · VAL-001 = 0
+**Decider:** NOT MEASURED at every seat (36 of 36)
+**Lock state:** OPEN
+
+© C. MATTHEW BLACKWELL — INDEPENDENT DESIGNER
+
+---
+
+## DESTINATION — TO BE COMPLETED BY C. MATTHEW BLACKWELL ONLY
+
+- Fabricator / laboratory name: ______________________________
+- Contact: ______________________________
+- Date of sending: ______________________________
+
+This package is UNSENT. It commissions nothing by itself: sending it and naming its destination are the acts of C. Matthew Blackwell alone. No fabricator, laboratory, or vendor is named anywhere in this document.
+
+---
+
+## 1. THE FAMILY TABLE — 36 ISSUED ROWS
+
+Every figure below is copied at full filed precision from the EQS-2030 record (targets and bands computed in that record from the EQS-2029 design table). Bands are ±1% INCLUSIVE on both weighed mass and measured W vol%. Decider status for every row: NOT MEASURED.
+
+| # | Seat | f | Target cell mass (g) | Mass band [lower, upper] (g) | Target W (vol%) | W band [lower, upper] (vol%) |
+|---|------|---|----------------------|------------------------------|-----------------|------------------------------|
+| 1 | Mercury | 0.2774479166666661 | 5.426999999999989 | [5.372729999999989, 5.481269999999989] | 27.744791666666607 | [27.46734374999994, 28.022239583333274] |
+| 2 | Venus | 0.267864583333333 | 5.242999999999994 | [5.190569999999994, 5.295429999999994] | 26.7864583333333 | [26.518593749999965, 27.054322916666635] |
+| 3 | Earth | 0.28197916666666667 | 5.514 | [5.4588600000000005, 5.56914] | 28.197916666666668 | [27.915937500000002, 28.479895833333334] |
+| 4 | Mars | 0.19963541666666706 | 3.933000000000008 | [3.8936700000000077, 3.972330000000008] | 19.963541666666707 | [19.76390625000004, 20.163177083333373] |
+| 5 | Jupiter | 0.06385416666666666 | 1.3259999999999998 | [1.3127399999999998, 1.33926] | 6.385416666666666 | [6.3215625, 6.449270833333332] |
+| 6 | Saturn | 0.03057291666666668 | 0.6870000000000003 | [0.6801300000000002, 0.6938700000000003] | 3.057291666666668 | [3.026718750000001, 3.0878645833333347] |
+| 7 | Uranus | 0.06093749999999958 | 1.269999999999992 | [1.257299999999992, 1.282699999999992] | 6.093749999999958 | [6.032812499999959, 6.154687499999958] |
+| 8 | Neptune | 0.08010416666666699 | 1.6380000000000061 | [1.621620000000006, 1.6543800000000062] | 8.0104166666667 | [7.930312500000033, 8.090520833333366] |
+| 9 | Pluto | 0.09135416666666725 | 1.8540000000000112 | [1.835460000000011, 1.8725400000000114] | 9.135416666666725 | [9.044062500000058, 9.226770833333392] |
+| 10 | Moon | 0.16895833333333365 | 3.344000000000006 | [3.310560000000006, 3.377440000000006] | 16.895833333333364 | [16.72687500000003, 17.064791666666697] |
+| 11 | Io | 0.17854166666666585 | 3.5279999999999845 | [3.4927199999999847, 3.5632799999999842] | 17.854166666666586 | [17.67562499999992, 18.032708333333254] |
+| 12 | Europa | 0.15171874999999935 | 3.012999999999988 | [2.982869999999988, 3.0431299999999877] | 15.171874999999934 | [15.020156249999935, 15.323593749999933] |
+| 13 | Ganymede | 0.09562500000000021 | 1.9360000000000042 | [1.9166400000000041, 1.9553600000000042] | 9.562500000000021 | [9.466875000000021, 9.658125000000021] |
+| 14 | Callisto | 0.09031249999999998 | 1.8339999999999996 | [1.8156599999999996, 1.8523399999999997] | 9.031249999999998 | [8.940937499999999, 9.121562499999998] |
+| 15 | Titan | 0.09270833333333367 | 1.8800000000000066 | [1.8612000000000064, 1.8988000000000067] | 9.270833333333368 | [9.178125000000033, 9.363541666666702] |
+| 16 | Enceladus | 0.07859375000000031 | 1.609000000000006 | [1.5929100000000058, 1.6250900000000061] | 7.859375000000031 | [7.780781250000031, 7.9379687500000315] |
+| 17 | Triton | 0.10213541666666645 | 2.060999999999996 | [2.040389999999996, 2.081609999999996] | 10.213541666666645 | [10.111406249999979, 10.315677083333311] |
+| 18 | Mimas | 0.05458333333333319 | 1.1479999999999972 | [1.1365199999999973, 1.1594799999999972] | 5.458333333333319 | [5.403749999999985, 5.512916666666652] |
+| 19 | Tethys | 0.04609375000000036 | 0.9850000000000069 | [0.9751500000000068, 0.9948500000000069] | 4.6093750000000355 | [4.563281250000035, 4.655468750000036] |
+| 20 | Dione | 0.07177083333333288 | 1.4779999999999913 | [1.4632199999999913, 1.4927799999999913] | 7.177083333333288 | [7.105312499999955, 7.248854166666621] |
+| 21 | Rhea | 0.059166666666666395 | 1.2359999999999949 | [1.223639999999995, 1.2483599999999948] | 5.916666666666639 | [5.857499999999973, 5.975833333333306] |
+| 22 | Iapetus | 0.051458333333333606 | 1.0880000000000052 | [1.0771200000000052, 1.0988800000000052] | 5.145833333333361 | [5.094375000000027, 5.197291666666694] |
+| 23 | Charon | 0.0834375000000001 | 1.702000000000002 | [1.684980000000002, 1.719020000000002] | 8.343750000000009 | [8.260312500000008, 8.42718750000001] |
+| 24 | Titania | 0.08390624999999982 | 1.7109999999999965 | [1.6938899999999966, 1.7281099999999965] | 8.390624999999982 | [8.306718749999982, 8.474531249999982] |
+| 25 | Oberon | 0.0796875 | 1.6300000000000001 | [1.6137000000000001, 1.6463] | 7.968749999999999 | [7.889062499999999, 8.048437499999999] |
+| 26 | Haumea | 0.09989583333333384 | 2.0180000000000096 | [1.9978200000000095, 2.03818000000001] | 9.989583333333384 | [9.88968750000005, 10.089479166666717] |
+| 27 | Eris | 0.12604166666666713 | 2.5200000000000093 | [2.494800000000009, 2.5452000000000097] | 12.604166666666714 | [12.478125000000047, 12.730208333333382] |
+| 28 | Ceres | 0.1073958333333338 | 2.1620000000000092 | [2.1403800000000093, 2.183620000000009] | 10.73958333333338 | [10.632187500000047, 10.846979166666713] |
+| 29 | Vesta | 0.17479166666666612 | 3.4559999999999897 | [3.42143999999999, 3.4905599999999897] | 17.47916666666661 | [17.304374999999943, 17.65395833333328] |
+| 30 | Pallas | 0.14531250000000018 | 2.8900000000000032 | [2.861100000000003, 2.9189000000000034] | 14.531250000000018 | [14.385937500000017, 14.676562500000019] |
+| 31 | Eros | 0.13385416666666694 | 2.6700000000000053 | [2.6433000000000053, 2.696700000000005] | 13.385416666666694 | [13.251562500000027, 13.519270833333362] |
+| 32 | Bennu | 0.05677083333333291 | 1.1899999999999917 | [1.1780999999999917, 1.2018999999999918] | 5.677083333333291 | [5.620312499999958, 5.7338541666666245] |
+| 33 | Ryugu | 0.05677083333333291 | 1.1899999999999917 | [1.1780999999999917, 1.2018999999999918] | 5.677083333333291 | [5.620312499999958, 5.7338541666666245] |
+| 34 | Itokawa | 0.09374999999999947 | 1.8999999999999901 | [1.8809999999999902, 1.91899999999999] | 9.374999999999947 | [9.281249999999947, 9.468749999999947] |
+| 35 | Sun | 0.06812499999999992 | 1.4079999999999984 | [1.3939199999999983, 1.4220799999999985] | 6.812499999999992 | [6.744374999999992, 6.880624999999992] |
+| 36 | water | 0.04687500000000025 | 1.0000000000000049 | [0.9900000000000049, 1.010000000000005] | 4.687500000000025 | [4.640625000000025, 4.734375000000025] |
+
+Rows 1–35 are the core body seats of the EQS-2029 design table; row 36 (water) is the annex media seat carried at EQS-2029.
+
+---
+
+## 2. LOCK TERMS (AS FILED IN EQS-2030)
+
+- **Bands:** ±1%, symmetric, INCLUSIVE bounds, applied independently to weighed mass (g) and to measured W vol%, per seat, exactly as tabulated above.
+- **No retest:** one qualifying weighing per issued seat is scored; a second weighing of any seat requires a new lock at the designer's word.
+- **No band movement:** the bounds filed in EQS-2030 do not move for any reason; a different band is a new lock, not an amendment.
+- **Full build record required:** a seat scores only with a full build record carrying all nine field groups in §3. A bare mass or composition number without its record is NOT MEASURED under this lock.
+- **Global kill rule (as filed):** Any single issued seat weighed outside its locked band, or any unlogged post-hoc adjustment to f or dev, fails the full-family claim. Stated strictness: the family claim is hostage to its hardest fabrication - Saturn, 0.6870000000000003 g at W 3.057291666666668 vol%.
+- **Twin rule — the family's built-in control:** each twin must land inside its own locked band AND the pair's weighed masses must match each other within +/-1% and their measured W vol% within +/-1%; a twin that lands in band while its pair does not, or a pair mismatch beyond +/-1%, fails both rows and, by the global kill rule, the full-family claim. Filed twin specification (identical for both seats): f 0.05677083333333291, W 5.677083333333291 vol%, cell 1.1899999999999917 g.
+- **Air — EXCLUDED from the weighing scope:** the air row is REFUSED as a filed-recipe consequence (f = -0.005144531250000001 < 0 against the recipe's filed 100 kg/m3 floor constant). It carries no band and no lab criterion; no build and no weighing scores it. It is invalidated only if the floor constant itself is superseded at the designer's word.
+- **Earth's divider:** Earth's divider verdict is recorded, not gated: F 15294.183142546357 AU vs wake 12.18251530373145 AU (the filed prints of EQS-2026/EQS-2029) - OUTSIDE - the filed geometry's computed output, resolved on the face of EQS-2026 and EQS-2029. It is not a kill condition under this lock and no weighing of Earth's cell is hostage to it.
+- **Status gate:** VAL-001 does not move on this lock, nor on any weighing under it alone: VAL-001 is external reproduction plus the designer's seal word.
+- **Armed checkpoints (as filed):** third-party hash and schema reproduction against the 8 source payload hashes behind EQS-2029 stands ARMED, NOT RUN; divider completeness stands classified in the lock (25 seats divider NOT FILED; Moon F NOT FILED), not resolved.
+
+---
+
+## 3. BUILD & MEASUREMENT REQUIREMENTS (AS FILED)
+
+**Cell specification (filed GENERATE recipe):** one cell per issued seat — a 1.000 cm3 composite cube, tungsten-loaded. Recipe constants as filed: rho_target = 5514 * exp(4 * (split - 18.319261532267927)); f = (rho_target - 100) / 19200; W vol% = 100 * f; cell mass (g) = rho_target x 1e-3. Density domain of the recipe: [100, 19300] kg/m3.
+
+**Decider (as filed):** fabrication of the specified 1 cm3 composite cell per seat and a single weighing with composition capture, under the full build record below.
+
+**Build record — the nine field groups (EQS-2019 template groups, as adapted and filed in EQS-2030). A weighing submission for a seat must carry all nine:**
+
+1. lot IDs
+2. powder/precursor certificates
+3. consolidation/sintering parameters
+4. nominal 1 cm3 geometry + measured tolerances before mass capture
+5. balance ID + calibration certificate
+6. T/humidity/buoyancy log
+7. single-weighing timestamp
+8. operator/facility ID
+9. SHA-256 of raw balance output
+
+Nothing beyond these filed requirements is specified: this package names no instrument model, no price, and no timeline.
+
+---
+
+## 4. FOR THE RECEIVING LABORATORY
+
+You are asked to fabricate, for each seat listed in §1, one 1.000 cm3 tungsten-loaded composite cell to the tabulated target composition (f and W vol%), to weigh each finished cell once, and to capture its measured composition (W vol%). For every seat, return the complete build record covering the nine field groups in §3, including the raw balance output and its SHA-256. Each seat is scored against its own locked ±1% inclusive band on both weighed mass and measured W vol%; the Bennu and Ryugu cells are additionally scored against each other (mutual match within ±1% on mass and W vol%). There is no retest under this lock: the single submitted weighing per seat is the scored weighing. Seats for which a full build record is not returned do not score.
+
+---
+
+UNSEALED · VAL-001 = 0 · DECIDER NOT MEASURED AT EVERY SEAT · THIS PACKAGE IS UNSENT AND COMMISSIONS NOTHING
+
+© C. MATTHEW BLACKWELL — INDEPENDENT DESIGNER

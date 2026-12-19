@@ -1,0 +1,29 @@
+# Post pack — EQS-2040–2043 · manifold sheet run, residual check, radiation-inclusive extension POSED, sheet verified
+© C. MATTHEW BLACKWELL — INDEPENDENT DESIGNER
+
+Nothing posted by the assistant. Posting is Matthew's move. The manifold sheet and the later sheet are Matthew's generator output, uploaded by him; boards and charts are desk-built under the Blueprint Configuration Lock, not his generator output. Hashes verified against disk 2026-12-19: board/chart file SHA-256 below; payloads read from the records' own payload_sha256 fields.
+
+## Attach order
+1. Board 2341 (EQS-2040): `snapshot-2341.png` — `806bde828d8403cdc825865dab2299215f358421111e61918b3302bc5af5b546`
+2. Board 2342 (EQS-2041): `snapshot-2342.png` — `f53a9436a2f9d6ab06dbd9e47aebbc2c8af3cc233a589693974251f6ef3b4144`
+3. Board 2343 (EQS-2042): `snapshot-2343.png` — `aa2144226efd6e1e72b5718eeb8975b46190f2b3c953186635da50e5e0d4a4e7`
+4. Board 2344 (EQS-2043): `snapshot-2344.png` — `7f1def154017063366c3ccb37aee0f0db99f2a734cec326a2ca996017c1aa3f7`
+
+On file, attach only if wanted: clock chart `eqs2040_clock_cmb_chart.png` — `d8c056fd55f4345558b9b33dcb7d315924c04f35ac358f851731f0f7c71155e9`; residual chart `eqs2041_residual_chart.png` — `14d68576b28246d23494eb78def55b15822c275171b9ebd501bebed2823aa240`; extension chart `eqs2042_extension_chart.png` — `c70976c3c2971964b8157ac9fc854df08434d24ef491cf58143a58860a453d6b`.
+
+## Copy-ready caption
+
+EQS-2040–2043 · THE CLOCK RUN TO THE CMB, THE RESIDUAL MEASURED IN FORM, THE EXTENSION POSED AT MY WORD.
+© C. MATTHEW BLACKWELL — INDEPENDENT DESIGNER
+
+EQS-2040: my Quantum Manifold Field Routing sheet (CMB-2026-AA-01) run through the filed engine. 46 checks — 25 accord / 14 garbled / 5 not legible / 2 not carried; no verifiable hash on the sheet. Metric/manifold/photonic faces: NO FILED FACE / NOT POSED. The one filed face that transports is the clock: at z = 1089, rho = 0.007036431885106928, H/H0 = 20197.379426178042; at z = 1100, rho = 0.006983640455716916. Checksum holds, anchors dev 0.0.
+
+EQS-2041: the residual check. The filed clock's rho(z)^-2 against radiation-inclusive E(z), Omega_r = 9e-5. The residual is the radiation term alone — identity verified, max abs dev 2.220e-16. rel_dev at z = 1089 is 0.14517621827630633. Crossings: 0.1% at z = 6.047018991736673, 1% at z = 69.35043938343165, 10% at z = 734.0000040253649. Form-vs-form only — NOT a measurement.
+
+EQS-2042: at my word, the radiation-inclusive extension POSED beside the unamended clock: rho_ext(z) = [0.315(1+z)^3 + 9e-5(1+z)^4 + 0.685]^(-1/4). rho_ext(1089) = 0.006575311434391777. No name, no code, no designation. POSED and UNTESTED — decider NOT NAMED, NOT MEASURED. The original clock stands as filed.
+
+EQS-2043: verification of my generator sheet depicting an empirical CMB/BAO falsification run. That run does not exist. 36 checks — 5 accord / 11 garbled / 9 not legible / 5 not carried / 6 exceeds record. No chi-squared, no decider verdict, no validation score stands in the record.
+
+Payloads: EQS-2040 10fb0d33480d9c478f6518af24d8be5a0b6b6d5604f088c5957d31ddbb7f8f19 · EQS-2041 6323c860a12cfd167caaa37d4ae1fd68d26badb6c762650941b658954b3e2493 · EQS-2042 d5fc14dd270595e81dbfa0f3568d11b56b6dd1f5ad5aa5ce8b396bd9dbf0710d · EQS-2043 3e56a92d17ef7ca65d4d16ee9f064ae55d251901a1605f7d892db1b9fd9fb966. Boards 2341–2344.
+Census 122 named objects / 215 laws · UNSEALED · VAL-001 = 0.
+Let the math and physics speak for themselves.

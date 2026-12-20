@@ -1,0 +1,86 @@
+# EQS-2050–2053 — SHA-256 / Artifact Checklist
+
+**For a second party cold-verifying the four records. Nothing in this checklist is sent anywhere by its preparation.**
+
+© C. MATTHEW BLACKWELL — INDEPENDENT DESIGNER
+
+Standing: UNSEALED. VAL-001 = 0.
+
+## How a second party cold-verifies
+
+1. For each record below, open the record JSON and read its `payload_sha256` field. That field is the record's own payload hash; it is not a hash of any file's bytes.
+2. Recompute the payload: take the record JSON, remove the `payload_sha256` field and the `crypto` field, serialize the remainder as canonical JSON (keys sorted, compact separators `,` and `:`), and take the SHA-256 of that serialization. The result must equal the `payload_sha256` field read in step 1. The result of that recomputation, performed on the files on disk when this checklist was prepared, is printed per record below (MATCH / MISMATCH).
+3. Run `sha256sum` on every artifact file listed below and compare each digest with the value printed beside its path. All digests in this checklist were computed from the files on disk at preparation time.
+4. For EQS-2053, additionally confirm that the SHA-256 of the preserved pull CSV equals the slice SHA-256 filed inside the record (`4655b5872bbd233ce6dadeb47071ae40ff8f38b3253ee7299f8964f408b2caa9`): the pull on disk is byte-identical to the pull the record was computed from.
+5. Any file whose digest differs, or which is absent, breaks the chain at that record. Absent files would be listed as MISSING; at preparation time, none were.
+
+## EQS-2050 — technology temperatures contact check (board 2351)
+
+- payload_sha256 (record field): `59873294059a3d01dd1f5c19114eafcbf69fd35a58abc7473bc50f13a34aa34f`
+- Payload recomputation: **MATCH**
+- Record JSON — `~/workspace/equations/eqs2050_record.json`
+  SHA-256: `e0349d78d679c6c6ac19c93abd3939c49ace28d265ab9d157ff2c9d19003dee9`
+- Datapack — `~/workspace/equations/eqs2050_datapack.enc`
+  SHA-256: `8979d4aa1be97c281a578317efad6fb97f277811b0e5fe11169a212028569f15`
+- Results JSON — `~/workspace/statechip/run2050_results.json`
+  SHA-256: `0ed33439a14dd4c347abbfd5a542eb068dbd8614ca65d096873dffbc120fa1f6`
+- Board PNG (2351) — `~/workspace/your_files/aether1-aila-snapshots/snapshot-2351.png`
+  SHA-256: `ee122d0e7a50fee223dc270135f5f776775254921e349c9735221cc93225929c`
+- Chart: none filed for this record. The board above is its visual artifact.
+
+## EQS-2051 — technology as detector (board 2352)
+
+- payload_sha256 (record field): `281e30f19beb6ba840f88acf1a92028dd81b47d962423863734503bb371227ad`
+- Payload recomputation: **MATCH**
+- Record JSON — `~/workspace/equations/eqs2051_record.json`
+  SHA-256: `e3e271a29dd1b9ebd689c8b01313736c238b0e789808e8089c9adc9585637dbe`
+- Datapack — `~/workspace/equations/eqs2051_datapack.enc`
+  SHA-256: `37f12137d5881471c721843bf64d6a7cc79d4b45e1c833367c28b3841567d0de`
+- Results JSON — `~/workspace/statechip/run2051_results.json`
+  SHA-256: `730ed6c47204e7edb9fcc791e40589535700dc607ee9e6f9eb046563b9f37231`
+- Board PNG (2352) — `~/workspace/your_files/aether1-aila-snapshots/snapshot-2352.png`
+  SHA-256: `50be5167c55e16250d45b30f475e4e92747569b1a577d64424c87552596c2db6`
+- Chart: none filed for this record. The board above is its visual artifact.
+
+## EQS-2052 — T_gamma leg scored against 46 published T_CMB(z) points (board 2353)
+
+- payload_sha256 (record field): `55165f3c4fb9d743dd638e193fa55e60fab2a68bdd1272c0e737d4ff280da9f6`
+- Payload recomputation: **MATCH**
+- Record JSON — `~/workspace/equations/eqs2052_record.json`
+  SHA-256: `133c04e54625ae65089cce5b6438ffe114652c13047e814d50cfbb4712dd9abe`
+- Datapack — `~/workspace/equations/eqs2052_datapack.enc`
+  SHA-256: `8c36cdf3fa3197053dedc994ba1fe6821fc6b71245549a46e92ace03de11422d`
+- Results JSON — `~/workspace/statechip/run2052_results.json`
+  SHA-256: `0bbb0753b7b3d097b0990da492331a23222d7864d0337c1bc0cab47135428cc0`
+- Board PNG (2353) — `~/workspace/your_files/aether1-aila-snapshots/snapshot-2353.png`
+  SHA-256: `a7fde4513448907192b19542ef427e165cc0c45d249e3745f3941555b62524a0`
+- Chart: none filed for this record. The board above is its visual artifact.
+
+## EQS-2053 — fresh Gaia DR4 MOD 673 reproduction (board 2354)
+
+- payload_sha256 (record field): `ca5508a63df3d8b06bdaed43c371807201d2b16f15554b48006b0422698ac086`
+- Payload recomputation: **MATCH**
+- Record JSON — `~/workspace/equations/eqs2053_record.json`
+  SHA-256: `4fecd598840a174322bdee7576e01a0d6f069b812ca72b64abcaca4a8db3554f`
+- Datapack — `~/workspace/equations/eqs2053_datapack.enc`
+  SHA-256: `35aaaf0000b678b7cb626d8d83e92d195077211869c19d4840957dba11431976`
+- Results JSON — `~/workspace/statechip/run2053_results.json`
+  SHA-256: `3cdf16c6ebe1af07a4808469e326e6928441732664dad2e133338d9279bf6885`
+- Board PNG (2354) — `~/workspace/your_files/aether1-aila-snapshots/snapshot-2354.png`
+  SHA-256: `1d31a94a62613390282d2e3a9024aaa5367b2bcc613b7fd3e0c728c22cd1940a`
+- Chart: none filed for this record. The board above is its visual artifact.
+- Pull CSV (Gaia DR4, MOD 673 = 7, 50,000 rows) — `~/workspace/univdyn/gaia_dr4_mod673_7.csv`
+  SHA-256: `4655b5872bbd233ce6dadeb47071ae40ff8f38b3253ee7299f8964f408b2caa9`
+  This equals the slice SHA-256 filed inside the EQS-2053 record: the preserved pull is byte-identical to the pull the record was computed from.
+
+## Artifact count
+
+17 files hashed: 4 record JSONs, 4 datapacks, 4 results JSONs, 4 board PNGs, 1 pull CSV. Payload recomputation: MATCH at all four records. MISSING items: none.
+
+## Standings
+
+- All four records UNSEALED. VAL-001 = 0.
+- Census: 122 named objects / 215 laws, unmoved by these records.
+- Nothing was posed, designated, or named by EQS-2050, EQS-2051, EQS-2052, or EQS-2053. Θ remains a working label.
+- ρ_ext stands POSED (EQS-2042) and UNTESTED, carried unmerged, and is not part of any parity or reproduction claim in these records.
+- T†, R_T, and the conserved product Kd_U × T† stand NOT MEASURED: no observational dataset and no instrument channel (EQS-2051).

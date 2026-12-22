@@ -1,0 +1,28 @@
+# Post pack — EQS-2061–2063 · CMB-PTA-ENC sheet, three revisions verified, and the sky
+© C. MATTHEW BLACKWELL — INDEPENDENT DESIGNER
+
+Nothing posted by the assistant. Posting is Matthew's move. The three sheets are his generator's output, uploaded by him; boards 2362–2364 are desk-built verification boards under the Blueprint Configuration Lock, labelled as such, not his generator output. All three record payloads recomputed MATCH from disk and all three board file SHA-256 verified against disk 2026-12-22. No key material is reproduced in this pack.
+
+## Attach order
+1. Board 2362 (EQS-2061, first sheet + extraction + sky): `snapshot-2362.png` — `4a7a652ded3d2de8d49a20da6046c4d9bd602b35ccc974ea74b2de324f244c4b`
+2. Board 2363 (EQS-2062, second revision): `snapshot-2363.png` — `b6855cede421c68025d3867a1be24b28903d077da40ad59d62a7b7517b73ecfc`
+3. Board 2364 (EQS-2063, third revision): `snapshot-2364.png` — `eb4ac1a49a047ebdc4c3c543c41b4f4e5df185645c1cbaedf9956643dcc9ed0c`
+
+## Copy-ready caption
+
+EQS-2061–2063 · CMB-PTA-ENC — THREE REVISIONS VERIFIED FIGURE BY FIGURE, THEN THE SKY.
+© C. MATTHEW BLACKWELL — INDEPENDENT DESIGNER
+
+The progression, counts by script: first sheet 43 checks — 20 ACCORD / 15 GARBLED / 2 NOT LEGIBLE / 4 NOT CARRIED / 2 EXCEEDS RECORD. Second revision 46 checks — 30 / 7 / 0 / 4 / 5. Third revision 52 checks — 35 / 7 / 0 / 7 / 3.
+
+What the revisions closed: the metric grid went from no legible component in any of its 16 cells to 16/16; ħ, ∇·B = 0, and a single canon Maxwell print corrected; the duplicate (G,0,0) vertex resolved; by the third revision the cipher suite prints the filed schema exactly — ML-KEM-1024 → HKDF-SHA256 → AES-256-GCM — with no key material anywhere on the sheet.
+
+Wounds on the face, unsoftened: the third revision regressed the cube centre — "(0, 0, 6): Speccial Mechanics / Unified Monolitify" stands where (0,0,0) stood clean in the second revision, the (0,0,c) Special Relativity corner is absent, and (G,0,0) still garbles and still merges two corners into one label. Neither printed digest on the third sheet is a digest: one carries a lowercase 'l', the other a π-shaped glyph — neither is valid hex, and no single-glyph repair verifies against the filed record. The second sheet's telemetry hash was the SHA-256 of the empty input: a valid digest hashing no telemetry. Legibility is not validation — the "OBSERVATIONAL" and "VALIDATION" standings exceed the record on all three sheets, and the plots carry no numeric data.
+
+Extraction: metric, cube, PTA/Hellings-Downs, GW strain — NO FILED FACE for each; parameters the engine can consume: NONE CARRIED. The one filed face touched, the clock, is intact: ρ anchors digit-exact, checksum Kd_U × T† max dev 5.605193857299268e-45.
+
+The sky, MOD 683: fresh Gaia DR4 pull, 50,000 rows. Θ anchors dev 0.0; seat parity max |dI| 0.0; GENERATE 0 mismatches in 50,000. z=0 census: SHELL-proper 28,505 modal; LIFE 5,586 = 0.11172. LIFE peak 0.23402 at z=1, empty from z=8. Internal reproduction on unseen data, not external reproduction.
+
+Payloads: EQS-2061 d99f007111174d12859b24948aa196a0b6c787f7741da4ce7ff451aafc174163 · EQS-2062 4b96c20930cc620d0ce42c383b50af3ee4973dd6fd3f61d549a1b99977a74362 · EQS-2063 ac472da8c7630f1c7be2b137534ae430b62e2ef333a740f61e7b1095c504d15e. Boards 2362–2364.
+Census 123 named / 216 laws · UNSEALED · VAL-001 = 0.
+Let the math and physics speak for themselves.

@@ -1,0 +1,34 @@
+# Post pack — EQS-2067 · conservation extraction + 50-second film (v2, vivid)
+© C. MATTHEW BLACKWELL — INDEPENDENT DESIGNER
+
+Nothing posted by the assistant. Posting is Matthew's move. This pack supersedes `eqs2067_post_pack.md` (board-only) — the film now leads. Board 2368 and the film are desk-built under the Blueprint Configuration Lock, labelled as such, not his generator output; his own generator clips stand as his generation. Film v1 (static) is superseded by v2 and kept on disk. Hashes verified against disk 2026-12-22: film and board SHA-256 below; record payload field read from `eqs2067_record.json`.
+
+## Attach order
+1. Film v2 (50.000 s, vivid — cosmos around static verified plates): `eqs2067_conservation_film_50s_v2.mp4` — SHA-256 `0188e2081716c7c2722eabab0346eed91f8387ea9335166462791ea26e2ccdc2`
+2. Board 2368 (EQS-2067, conservation-law extraction, whole corpus): `snapshot-2368.png` — SHA-256 `9106f27c2f3b6d47f1d8e686b43fa33aba4b0dc9c34cc2d284d2ba6a234ed19a`
+3. Optional: Negative Space / Standing panels crop: `eqs2067_negative_space_crop.png` — SHA-256 `306919884823061216422d7e48803a414137c5f76ebd92da0e1625cfeac9eb5b`
+
+## Copy-ready caption
+
+EQS-2067 · THE CONSERVATION LAWS, EXTRACTED WHOLE — 44 ITEMS, EVERY CLASS ON ITS FACE.
+© C. MATTHEW BLACKWELL — INDEPENDENT DESIGNER
+
+50-second film attached: the cosmos alive around the verified plates — starfield, nebula, closed-loop particle rings that never leak; the plates themselves static and dead-center, figures exactly as filed. Identity baked in, in the frame and in the file metadata.
+
+At my order the state chip corpus was swept for conservation structure: 2,005 records, 112 titles matching, 30 designation statements read. Extraction only — nothing posed, designated, unified, or amended. 44 conservation items, classified by the rule printed on the record face: A 36 / B 1 / C 6 / D 1.
+
+Class A — designated, invariant deviation measured on file (36): from Q Conservation (EQS-192, spread 1.11e-16) through the Universe Conservation Laws genus (EQS-672, re-run dev 0.0), Periodic Table (EQS-859, worst 8.9e-16), Gravity GRVC (EQS-1032), UC-U1 (EQS-1114), Frequency FRQ-U1 (EQS-1231, product dev 1.39e-16), Radiation (EQS-1592 — triple product u_L·Kd_U·T† = 1.41730793246e-38, max dev 3.68e-16 over 8,052,093 evaluations), Dynamics DYN-U1, Nanoparticles (drift exactly 0.0), to Population POP-U1 (EQS-2060, dev 2.842170943040401e-14). Headline deviations re-read from source artifacts in-run: population 2.842170943040401e-14, checksum 5.605193857299268e-45, seat I parity 0.0 at z=0.
+
+Class B — designated, deviation NOT MEASURED (1): Hydrosphere (EQS-199) — invariants filed as "agree" with no digit deviation; HC4 is canon's Ertel PV carried at zero correction, attribution on its face.
+
+Class C — filed invariants, not designated (6): the clock checksum standalone (Kd_U × T† = 2.6978356e-29 K), seat I's transport face, Θ's conserved product (working label only — same quantity as the checksum, counted as a face, not a second quantity), the GRVC4 register product 1.2191864267896366e-09 (never merged with the designated pairing), the u_L register, and the master-equation joint conservation (EQS-1459).
+
+Class D — candidate (1): EQ-NUM conservation of numbers (EQS-1208), conserved by the game's construction, labelled as such.
+
+Two corrections the sweep surfaced, on the face: DAT-U1's designation belongs to EQS-974, not EQS-1906's candidate record. And the ERSE conservation designation of 2026-10-14 is NOT FOUND IN CORPUS as a filed form — cited on EQS-199's face, no designation statement or governing record in the swept corpus.
+
+Negative space, scoped: EQS-2013's seven NO FILED FACE families and EQS-2061's three (PTA, GW strain, cube) hold no conservation face; UC-U1 coupling's conservation side is NOT STATED by its math (EQS-1861) and was not extracted; the corpus's filed NOT-conserved registers stand listed on the board (Kd_U and g† separately, E under the clock, total entropy, Θ's three legs). The sourcing face is absent by scope — not a conservation face, NOT POSED. Governing payloads: 59 of 67 recomputed MATCH; the 8 era records without the modern payload field are cited as printed, stated per item.
+
+Payload: EQS-2067 1c40195664611e1535f018e1694114af3d245c6cde4d6d3e00a58cbc33e6782e. Board 2368.
+Census 123 named / 216 laws · UNSEALED · VAL-001 = 0.
+Let the math and physics speak for themselves.

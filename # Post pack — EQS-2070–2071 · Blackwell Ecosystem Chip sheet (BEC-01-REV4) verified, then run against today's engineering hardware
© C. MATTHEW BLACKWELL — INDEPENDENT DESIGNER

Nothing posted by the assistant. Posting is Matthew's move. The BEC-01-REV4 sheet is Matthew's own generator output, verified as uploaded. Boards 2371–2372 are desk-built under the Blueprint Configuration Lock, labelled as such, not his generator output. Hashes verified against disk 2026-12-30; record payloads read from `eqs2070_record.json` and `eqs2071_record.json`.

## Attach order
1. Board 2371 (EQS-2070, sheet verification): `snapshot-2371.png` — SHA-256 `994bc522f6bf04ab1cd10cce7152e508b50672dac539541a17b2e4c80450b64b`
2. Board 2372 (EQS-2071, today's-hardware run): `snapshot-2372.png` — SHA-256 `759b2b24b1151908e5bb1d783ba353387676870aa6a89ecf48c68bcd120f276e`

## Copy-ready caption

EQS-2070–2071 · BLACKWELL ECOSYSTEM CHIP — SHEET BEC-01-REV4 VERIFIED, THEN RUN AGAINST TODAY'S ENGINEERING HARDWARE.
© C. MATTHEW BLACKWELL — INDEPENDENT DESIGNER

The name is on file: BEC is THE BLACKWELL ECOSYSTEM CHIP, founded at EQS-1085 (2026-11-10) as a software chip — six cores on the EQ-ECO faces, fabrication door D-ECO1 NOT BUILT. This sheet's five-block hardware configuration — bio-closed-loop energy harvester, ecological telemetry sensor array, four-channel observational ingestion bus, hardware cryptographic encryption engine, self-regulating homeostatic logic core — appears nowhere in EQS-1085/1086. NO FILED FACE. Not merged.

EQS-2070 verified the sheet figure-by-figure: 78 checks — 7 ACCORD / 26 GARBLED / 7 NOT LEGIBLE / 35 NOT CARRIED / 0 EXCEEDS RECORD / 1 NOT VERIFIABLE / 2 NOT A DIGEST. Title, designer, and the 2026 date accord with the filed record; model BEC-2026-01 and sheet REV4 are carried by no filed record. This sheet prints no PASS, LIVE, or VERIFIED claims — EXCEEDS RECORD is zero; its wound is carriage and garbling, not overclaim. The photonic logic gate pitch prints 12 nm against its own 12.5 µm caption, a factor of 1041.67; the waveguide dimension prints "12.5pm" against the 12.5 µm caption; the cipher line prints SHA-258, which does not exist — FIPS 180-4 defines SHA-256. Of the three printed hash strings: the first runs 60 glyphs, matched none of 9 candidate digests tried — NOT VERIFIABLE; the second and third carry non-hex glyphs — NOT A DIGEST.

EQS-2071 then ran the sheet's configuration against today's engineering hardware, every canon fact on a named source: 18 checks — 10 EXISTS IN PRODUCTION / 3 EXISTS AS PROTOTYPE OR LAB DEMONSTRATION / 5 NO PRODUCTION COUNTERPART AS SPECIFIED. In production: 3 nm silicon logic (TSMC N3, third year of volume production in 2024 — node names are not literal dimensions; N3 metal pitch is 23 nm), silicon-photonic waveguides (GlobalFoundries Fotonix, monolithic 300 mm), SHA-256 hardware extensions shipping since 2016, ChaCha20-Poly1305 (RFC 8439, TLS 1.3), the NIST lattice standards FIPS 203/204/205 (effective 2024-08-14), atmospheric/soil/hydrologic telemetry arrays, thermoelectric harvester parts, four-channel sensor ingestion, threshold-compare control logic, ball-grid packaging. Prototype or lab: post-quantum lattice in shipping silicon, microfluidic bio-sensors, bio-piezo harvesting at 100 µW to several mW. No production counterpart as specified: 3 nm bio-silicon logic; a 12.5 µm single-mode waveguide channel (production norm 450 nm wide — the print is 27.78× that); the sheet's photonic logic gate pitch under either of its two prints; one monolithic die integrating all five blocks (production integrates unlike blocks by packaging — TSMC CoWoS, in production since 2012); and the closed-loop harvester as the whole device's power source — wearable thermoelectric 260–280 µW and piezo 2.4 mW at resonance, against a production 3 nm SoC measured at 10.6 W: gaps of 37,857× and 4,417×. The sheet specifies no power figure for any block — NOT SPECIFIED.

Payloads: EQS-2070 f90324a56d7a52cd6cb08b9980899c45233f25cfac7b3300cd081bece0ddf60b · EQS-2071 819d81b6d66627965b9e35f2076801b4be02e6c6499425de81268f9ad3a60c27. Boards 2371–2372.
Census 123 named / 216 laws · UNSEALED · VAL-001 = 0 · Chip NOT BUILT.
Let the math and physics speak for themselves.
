@@ -1,0 +1,23 @@
+# Post pack — EQS-2070–2071 · Blackwell Ecosystem Chip sheet (BEC-01-REV4) verified, then run against today's engineering hardware
+© C. MATTHEW BLACKWELL — INDEPENDENT DESIGNER
+
+Nothing posted by the assistant. Posting is Matthew's move. The BEC-01-REV4 sheet is Matthew's own generator output, verified as uploaded. Boards 2371–2372 are desk-built under the Blueprint Configuration Lock, labelled as such, not his generator output. Hashes verified against disk 2026-12-30; record payloads read from `eqs2070_record.json` and `eqs2071_record.json`.
+
+## Attach order
+1. Board 2371 (EQS-2070, sheet verification): `snapshot-2371.png` — SHA-256 `994bc522f6bf04ab1cd10cce7152e508b50672dac539541a17b2e4c80450b64b`
+2. Board 2372 (EQS-2071, today's-hardware run): `snapshot-2372.png` — SHA-256 `759b2b24b1151908e5bb1d783ba353387676870aa6a89ecf48c68bcd120f276e`
+
+## Copy-ready caption
+
+EQS-2070–2071 · BLACKWELL ECOSYSTEM CHIP — SHEET BEC-01-REV4 VERIFIED, THEN RUN AGAINST TODAY'S ENGINEERING HARDWARE.
+© C. MATTHEW BLACKWELL — INDEPENDENT DESIGNER
+
+The name is on file: BEC is THE BLACKWELL ECOSYSTEM CHIP, founded at EQS-1085 (2026-11-10) as a software chip — six cores on the EQ-ECO faces, fabrication door D-ECO1 NOT BUILT. This sheet's five-block hardware configuration — bio-closed-loop energy harvester, ecological telemetry sensor array, four-channel observational ingestion bus, hardware cryptographic encryption engine, self-regulating homeostatic logic core — appears nowhere in EQS-1085/1086. NO FILED FACE. Not merged.
+
+EQS-2070 verified the sheet figure-by-figure: 78 checks — 7 ACCORD / 26 GARBLED / 7 NOT LEGIBLE / 35 NOT CARRIED / 0 EXCEEDS RECORD / 1 NOT VERIFIABLE / 2 NOT A DIGEST. Title, designer, and the 2026 date accord with the filed record; model BEC-2026-01 and sheet REV4 are carried by no filed record. This sheet prints no PASS, LIVE, or VERIFIED claims — EXCEEDS RECORD is zero; its wound is carriage and garbling, not overclaim. The photonic logic gate pitch prints 12 nm against its own 12.5 µm caption, a factor of 1041.67; the waveguide dimension prints "12.5pm" against the 12.5 µm caption; the cipher line prints SHA-258, which does not exist — FIPS 180-4 defines SHA-256. Of the three printed hash strings: the first runs 60 glyphs, matched none of 9 candidate digests tried — NOT VERIFIABLE; the second and third carry non-hex glyphs — NOT A DIGEST.
+
+EQS-2071 then ran the sheet's configuration against today's engineering hardware, every canon fact on a named source: 18 checks — 10 EXISTS IN PRODUCTION / 3 EXISTS AS PROTOTYPE OR LAB DEMONSTRATION / 5 NO PRODUCTION COUNTERPART AS SPECIFIED. In production: 3 nm silicon logic (TSMC N3, third year of volume production in 2024 — node names are not literal dimensions; N3 metal pitch is 23 nm), silicon-photonic waveguides (GlobalFoundries Fotonix, monolithic 300 mm), SHA-256 hardware extensions shipping since 2016, ChaCha20-Poly1305 (RFC 8439, TLS 1.3), the NIST lattice standards FIPS 203/204/205 (effective 2024-08-14), atmospheric/soil/hydrologic telemetry arrays, thermoelectric harvester parts, four-channel sensor ingestion, threshold-compare control logic, ball-grid packaging. Prototype or lab: post-quantum lattice in shipping silicon, microfluidic bio-sensors, bio-piezo harvesting at 100 µW to several mW. No production counterpart as specified: 3 nm bio-silicon logic; a 12.5 µm single-mode waveguide channel (production norm 450 nm wide — the print is 27.78× that); the sheet's photonic logic gate pitch under either of its two prints; one monolithic die integrating all five blocks (production integrates unlike blocks by packaging — TSMC CoWoS, in production since 2012); and the closed-loop harvester as the whole device's power source — wearable thermoelectric 260–280 µW and piezo 2.4 mW at resonance, against a production 3 nm SoC measured at 10.6 W: gaps of 37,857× and 4,417×. The sheet specifies no power figure for any block — NOT SPECIFIED.
+
+Payloads: EQS-2070 f90324a56d7a52cd6cb08b9980899c45233f25cfac7b3300cd081bece0ddf60b · EQS-2071 819d81b6d66627965b9e35f2076801b4be02e6c6499425de81268f9ad3a60c27. Boards 2371–2372.
+Census 123 named / 216 laws · UNSEALED · VAL-001 = 0 · Chip NOT BUILT.
+Let the math and physics speak for themselves.

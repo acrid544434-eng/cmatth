@@ -1,0 +1,617 @@
+{
+ "record": "EQS-2072",
+ "title": "THE BLACKWELL ECOSYSTEM CHIP (EQS-1085) RUN WITH THE SKY, MOD 701 - READING A: THE FILED SOFTWARE CHIP EXECUTED UNMODIFIED, ALL SIX CORES ON THEIR FILED INPUTS (RUN_TESTS 8/8; STACK/BUDGET/POPULATION REPRODUCE THE FILED EQS-1086 LIVE RUN AT DEV 0.0), AND A FRESH 50,000-ROW GAIA DR4 SLICE (MOD 701, PULL SHA-256 743686256550B2CB8DC087214D15CDD6F10BD3BA41F43DE78D6312D1C3E61BC3) SEATED THROUGH THE CHIP'S OWN REGISTER MACHINERY (GAS_CORE.REG): Z=0 CENSUS - LIFE 5,554 (0.11108, INSIDE THE FILED SLICE SPAN), SHELL-PROPER 28,517 MODAL; LIFE PEAKS AT Z=1 (11,610, 0.23220) AND EMPTIES FROM Z=6; THE CHIP'S OWN ECO2 FLOOR BAND [176.80, 202.47] ON THE SLICE AT Z=0: FLOORED 27,222 / FLOORLESS 22,778; CLOCK CHECKSUM MAX DEV 5.605193857299268E-45; CLOCK CORE LIVE MEMBERSHIP ON ITS FILED PDG-2025 CENSUS GROWS 7 (Z=0) TO 18 (Z=10); FROZEN CHECKS 7/7. UNSEALED; VAL-001 = 0; CENSUS 123/216 UNMOVED; CHIP NOT BUILT (D-ECO1)",
+ "designer": "C. MATTHEW BLACKWELL",
+ "attribution": "(c) C. MATTHEW BLACKWELL - INDEPENDENT DESIGNER",
+ "date": "2026-12-31",
+ "identity": "C. MATTHEW BLACKWELL - INDEPENDENT DESIGNER - IDENTITY VERIFICATION BAKED IN",
+ "origin": "Matthew's order, 2026-12-31 10:02 CST: 'Run My eco chip with the sky'; two readings named and Reading A tapped 10:03 CST - MOD 701 Gaia sky slice through the chip. Reading B (fresh GOES + USGS living-sky run, EQS-1086 pattern) was NOT ordered and was NOT run",
+ "hard_limits": [
+  "The chip ran UNMODIFIED: ecochip.py SHA-256 23a66a59547a5201f3e9d060798dd154163829b2af7d72a7e955c2a393b603b7 accords with the EQS-1085 filing print prefix; gas_core.py likewise untouched. Any core behaviour reported here is the filed software's own, including the BUDGET accounts gate, which raises by design and was never forced.",
+  "The CLOCK core's census input is a STANDING FILE (PDG-2025 census, EQS-702), labelled as such wherever it appears - it is not a live pull and lends the run no live-data standing. The sky slice is the run's only fresh data.",
+  "The LIFE fraction comparison against the filed slice span [0.10956, 0.11518] is a labelled comparison, NOT a bar - no kill attaches to it, as at EQS-2064.",
+  "The ECO2 FLOOR census is the chip's own E-band face stated separately from the standard split-band census; the two censuses classify different quantities (E vs split) and are never merged.",
+  "Nothing posed, designated or sealed by this record. UNSEALED; VAL-001 = 0; census 123/216 unmoved; the Ecosystem Chip is a software chip - NOT BUILT (door D-ECO1, EQS-1085)."
+ ],
+ "chip": {
+  "file": "workspace/ecochip/ecochip.py",
+  "sha256": "23a66a59547a5201f3e9d060798dd154163829b2af7d72a7e955c2a393b603b7",
+  "eqs1085_filed_sha256_prefix": "23a66a59547a5201",
+  "sha_prefix_accords": true,
+  "gas_core_sha256": "5057451b12aba65144e632d22d1d29bc251b02d42bc02d70615098a1a931f812",
+  "modified": false,
+  "read": "ecochip.py imported unmodified for this run; its SHA-256 prefix accords with the EQS-1085 filing print"
+ },
+ "run_tests": {
+  "results": [
+   {
+    "name": "stack seats accord",
+    "pass": true
+   },
+   {
+    "name": "span 45.1419",
+    "pass": true
+   },
+   {
+    "name": "two-axis: humanity shell/empty",
+    "pass": true
+   },
+   {
+    "name": "floor rule 241 stations",
+    "pass": true
+   },
+   {
+    "name": "budget ratios + EMITTED",
+    "pass": true
+   },
+   {
+    "name": "accounts gate refuses",
+    "pass": true
+   },
+   {
+    "name": "population accord",
+    "pass": true
+   },
+   {
+    "name": "artefact above makers",
+    "pass": true
+   }
+  ],
+  "passed": 8,
+  "total": 8
+ },
+ "cores": {
+  "STACK_ECO1": {
+   "seats_E": {
+    "geosphere": 183.40029306350823,
+    "ocean": 170.86274568045144,
+    "atmosphere": 162.45489947905986,
+    "technosphere": 149.77773675827967,
+    "humanity": 138.25840846059975
+   },
+   "spacings": [
+    12.53754738305679,
+    8.407846201391578,
+    12.677162720780188,
+    11.51932829767992
+   ],
+   "span": 45.141884602908476,
+   "two_axis": {
+    "geosphere": [
+     "IN SHELL",
+     "FLOORED"
+    ],
+    "ocean": [
+     "IN SHELL",
+     "EMPTY BAND"
+    ],
+    "atmosphere": [
+     "OTHER",
+     "EMPTY BAND"
+    ],
+    "technosphere": [
+     "IN SHELL",
+     "EMPTY BAND"
+    ],
+    "humanity": [
+     "IN SHELL",
+     "EMPTY BAND"
+    ]
+   },
+   "registers_full": {
+    "geosphere": {
+     "E": 183.40029306350823,
+     "Kd": 8164101435697802.0,
+     "split": 18.319261532267927,
+     "I": 165.0810315312403
+    },
+    "ocean": {
+     "E": 170.86274568045144,
+     "Kd": 3519953641938856.5,
+     "split": 17.898612107265116,
+     "I": 152.96413357318633
+    },
+    "atmosphere": {
+     "E": 162.45489947905986,
+     "Kd": 121686683684213.22,
+     "split": 16.21623534537116,
+     "I": 146.2386641336887
+    },
+    "technosphere": {
+     "E": 149.77773675827967,
+     "Kd": 4916884526469119.0,
+     "split": 18.06572574925751,
+     "I": 131.71201100902215
+    },
+    "humanity": {
+     "E": 138.25840846059975,
+     "Kd": 3494102959351496.0,
+     "split": 17.894926536830816,
+     "I": 120.36348192376894
+    }
+   }
+  },
+  "FLOOR_ECO2": {
+   "host_floored_all_epochs": true,
+   "rungs_floorless_all_epochs": true
+  },
+  "BUDGET_ECO3": {
+   "audit": {
+    "open_over_internal": 9.768085106382978,
+    "open_over_human": 23.351983723296033,
+    "two_lights": "EMITTED"
+   },
+   "accounts_gate": {
+    "close_attempted_on": "open_term",
+    "raised": true,
+    "message": "account open_term stands OPEN/UNRESOLVED - an ecosystem ledger is not closed by declaration",
+    "read": "the accounts gate refusing closure is the FILED behaviour of ECO3 (EQS-1081/1085) - the ledger is not closed by declaration; reported, never forced"
+   },
+   "ledger": {
+    "intercepted_W": 1.73429533468971e+17,
+    "absorbed_W": 1.232e+17,
+    "reflected_W": 5.1009e+16,
+    "emitted_W": 1.2247e+17,
+    "internal_W": 47000000000000.0,
+    "human_W": 19660000000000.0,
+    "open_term_W": 459100000000000.0
+   }
+  },
+  "CYCLE_ECO4": {
+   "interior_priced_log10_Xi": 79.49,
+   "interior_direct": "UNRESOLVED - direct in-place measurement, no instrument reads the deep interior",
+   "spheres_from_interior_output": [
+    "atmosphere",
+    "ocean"
+   ],
+   "species_from_spheres": "humanity"
+  },
+  "POPULATION_ECO5": {
+   "seat_62kg_1010_N8_2e9": 138.25840846059975,
+   "artefact_vs_makers": {
+    "gap_nats": 11.51932829767992,
+    "artefact_above_makers": true
+   },
+   "growth_default_3pct": {
+    "10": 150.22773675827966,
+    "50": 152.02773675827967,
+    "100": 154.27773675827967
+   }
+  },
+  "CLOCK_ECO6": {
+   "input": "standing file workspace/equations/eqs702_data/pdg2025_census.csv (PDG 2025 census, EQS-702) - the roster the clock machinery was filed with (EQS-970 clock leg route; the core carries the same MST 33.99055169113607 and gas_core LIVE_RULE 27.63102111592955); a standing file, NOT a live pull",
+   "input_sha256": "6aeac2256e23b5e8fe17d38b334035ec9990e90c84fc1e849affa55ad22f0099",
+   "census_rows_in_file": 3257,
+   "distinct_names_as_the_core_dedupes": 3255,
+   "live_count_by_z": {
+    "0": 7,
+    "1": 7,
+    "2": 7,
+    "3": 11,
+    "4": 12,
+    "5": 13,
+    "6": 13,
+    "7": 13,
+    "8": 13,
+    "9": 16,
+    "10": 18
+   },
+   "read": "live(z) counts the distinct census names whose (m/MST)^(3/2) x rho(z) <= LIVE_RULE - as rho(z) falls with z the product shrinks, so MORE of the roster satisfies the rule: membership GROWS with z (7 live at z=0, 18 at z=10 on this grid)",
+   "narration_correction": "the first-pass compute printed this read with the direction inverted (membership stated to fall); the counts themselves were and are [7, 7, 7, 11, 12, 13, 13, 13, 13, 16, 18] - a narration defect in the run script, corrected here with both statements on the face; no number changed"
+  }
+ },
+ "sky_mod701": {
+  "archive": "Gaia DR4, TAP sync via gea.esac.esa.int (tap-server), curl only, gaiadr4.ap_xp direct (the established sky-run route; modulus advanced 691 -> 701): SELECT TOP 50000 source_id, mass_flame, radius_flame FROM gaiadr4.ap_xp WHERE MOD(source_id, 701) = 7 AND mass_flame IS NOT NULL AND radius_flame IS NOT NULL. Fresh pull taken 2026-12-31 for this run; CSV preserved at ~/workspace/univdyn/gaia_dr4_mod701_7.csv. Pull history on the face: the first attempts on 2026-12-31 returned the archive SERVICE ERROR 503 page (synchronous queue full, 150 jobs) and were retried per the standing route until the CSV landed; the error pages are preserved beside the slice (gaia_dr4_mod701_7_errorpage.html)",
+  "query": "SELECT TOP 50000 source_id, mass_flame, radius_flame FROM gaiadr4.ap_xp WHERE MOD(source_id, 701) = 7 AND mass_flame IS NOT NULL AND radius_flame IS NOT NULL",
+  "slice_sha256": "743686256550b2cb8dc087214d15cdd6f10bd3ba41f43de78d6312d1c3e61bc3",
+  "rows": 50000,
+  "modulus": 701,
+  "slice_definition": "asserted in-run: every source_id MOD 701 = 7",
+  "register_route": "the chip's own register machinery - gas_core.reg(M, rho_bar) per seat, rho_bar the seat mean density from the slice mass/radius (MS = 1.98892e30 kg, RS = 6.957e8 m, the slice constants of the MOD-run family); bands on split exactly as filed",
+  "census_z0": {
+   "ABOVE SHELL": 58,
+   "LIFE BAND": 5554,
+   "SHELL": 28517,
+   "SEAM": 735,
+   "TECH GAP": 7281,
+   "UNNAMED": 6812,
+   "GAS GAP": 1043,
+   "BELOW FLOOR": 0
+  },
+  "shell_proper_z0": 28517,
+  "life_z0": 5554,
+  "life_fraction_z0": 0.11108,
+  "life_fraction_vs_filed_slice_span": {
+   "filed_span": [
+    0.10956,
+    0.11518
+   ],
+   "this_slice": 0.11108,
+   "inside_the_span": true,
+   "read": "a labelled comparison against the filed slice family span, NOT a bar - no kill attaches to it"
+  },
+  "modal_band_z0": "SHELL",
+  "seat_spans_z0": {
+   "E": {
+    "min": 199.7199786738356,
+    "max": 205.88836629373534,
+    "median": 202.42733569096043
+   },
+   "split": {
+    "min": 13.741174122643994,
+    "max": 18.959460652676167,
+    "median": 17.95177749479722
+   },
+   "I": {
+    "min": 180.95810132725788,
+    "max": 191.52605789653703,
+    "median": 184.49429217181336
+   }
+  },
+  "eco2_floor_census_z0": {
+   "band": [
+    176.8,
+    202.47
+   ],
+   "FLOORED": 27222,
+   "FLOORLESS": 22778,
+   "read": "the chip's own ECO2 band applied to the slice E seats at z=0, stated separately from the standard split bands - this is the Ecosystem Chip's own face on the sky, not the register band census"
+  },
+  "checksum": {
+   "identity": "Kd_U x T-dagger = 2.6978356e-29 K",
+   "grid": [
+    0,
+    0.25,
+    0.5,
+    1,
+    2,
+    3,
+    5,
+    10,
+    100,
+    500,
+    1026,
+    1089,
+    1100
+   ],
+   "max_abs_dev": 5.605193857299268e-45,
+   "read": "Kd_U = 10.16 rho^2, T-dagger = 2.65535e-30 rho^-2 on the chip's own clock rho(z) - an identity by construction (10.16 x 2.65535e-30), verified numerically on the slice run's grid"
+  },
+  "sweep": [
+   {
+    "z": 0,
+    "rho_z": 1.0,
+    "ln_rho_z": 0.0,
+    "census": {
+     "ABOVE SHELL": 58,
+     "LIFE BAND": 5554,
+     "SHELL": 28517,
+     "SEAM": 735,
+     "TECH GAP": 7281,
+     "UNNAMED": 6812,
+     "GAS GAP": 1043,
+     "BELOW FLOOR": 0
+    },
+    "life": 5554,
+    "life_fraction": 0.11108,
+    "modal_band": "SHELL",
+    "transport_parity_max_abs_dI": 0.0,
+    "eco2_floor": {
+     "FLOORED": 27222,
+     "FLOORLESS": 22778
+    }
+   },
+   {
+    "z": 1,
+    "rho_z": 0.7473826151831106,
+    "ln_rho_z": -0.2911780225931584,
+    "census": {
+     "ABOVE SHELL": 0,
+     "LIFE BAND": 11610,
+     "SHELL": 10698,
+     "SEAM": 1031,
+     "TECH GAP": 10601,
+     "UNNAMED": 13967,
+     "GAS GAP": 2093,
+     "BELOW FLOOR": 0
+    },
+    "life": 11610,
+    "life_fraction": 0.2322,
+    "modal_band": "UNNAMED",
+    "transport_parity_max_abs_dI": 0.0,
+    "eco2_floor": {
+     "FLOORED": 40043,
+     "FLOORLESS": 9957
+    }
+   },
+   {
+    "z": 2,
+    "rho_z": 0.5743427220545422,
+    "ln_rho_z": -0.5545289840918989,
+    "census": {
+     "ABOVE SHELL": 0,
+     "LIFE BAND": 1507,
+     "SHELL": 2503,
+     "SEAM": 780,
+     "TECH GAP": 18558,
+     "UNNAMED": 23873,
+     "GAS GAP": 2779,
+     "BELOW FLOOR": 0
+    },
+    "life": 1507,
+    "life_fraction": 0.03014,
+    "modal_band": "UNNAMED",
+    "transport_parity_max_abs_dI": 2.842170943040401e-14,
+    "eco2_floor": {
+     "FLOORED": 43933,
+     "FLOORLESS": 6067
+    }
+   },
+   {
+    "z": 3,
+    "rho_z": 0.46800395706497744,
+    "ln_rho_z": -0.75927852783319,
+    "census": {
+     "ABOVE SHELL": 0,
+     "LIFE BAND": 200,
+     "SHELL": 412,
+     "SEAM": 155,
+     "TECH GAP": 8044,
+     "UNNAMED": 37759,
+     "GAS GAP": 3430,
+     "BELOW FLOOR": 0
+    },
+    "life": 200,
+    "life_fraction": 0.004,
+    "modal_band": "UNNAMED",
+    "transport_parity_max_abs_dI": 2.842170943040401e-14,
+    "eco2_floor": {
+     "FLOORED": 46051,
+     "FLOORLESS": 3949
+    }
+   },
+   {
+    "z": 4,
+    "rho_z": 0.39748639075848785,
+    "ln_rho_z": -0.922594582559418,
+    "census": {
+     "ABOVE SHELL": 0,
+     "LIFE BAND": 17,
+     "SHELL": 73,
+     "SEAM": 29,
+     "TECH GAP": 1940,
+     "UNNAMED": 43713,
+     "GAS GAP": 4228,
+     "BELOW FLOOR": 0
+    },
+    "life": 17,
+    "life_fraction": 0.00034,
+    "modal_band": "UNNAMED",
+    "transport_parity_max_abs_dI": 2.842170943040401e-14,
+    "eco2_floor": {
+     "FLOORED": 47375,
+     "FLOORLESS": 2625
+    }
+   },
+   {
+    "z": 5,
+    "rho_z": 0.34731321873936216,
+    "ln_rho_z": -1.0575282585128274,
+    "census": {
+     "ABOVE SHELL": 0,
+     "LIFE BAND": 2,
+     "SHELL": 5,
+     "SEAM": 4,
+     "TECH GAP": 528,
+     "UNNAMED": 44115,
+     "GAS GAP": 5346,
+     "BELOW FLOOR": 0
+    },
+    "life": 2,
+    "life_fraction": 4e-05,
+    "modal_band": "UNNAMED",
+    "transport_parity_max_abs_dI": 2.842170943040401e-14,
+    "eco2_floor": {
+     "FLOORED": 48209,
+     "FLOORLESS": 1791
+    }
+   },
+   {
+    "z": 6,
+    "rho_z": 0.3096796396752446,
+    "ln_rho_z": -1.1722169362524144,
+    "census": {
+     "ABOVE SHELL": 0,
+     "LIFE BAND": 0,
+     "SHELL": 2,
+     "SEAM": 0,
+     "TECH GAP": 141,
+     "UNNAMED": 42953,
+     "GAS GAP": 6904,
+     "BELOW FLOOR": 0
+    },
+    "life": 0,
+    "life_fraction": 0.0,
+    "modal_band": "UNNAMED",
+    "transport_parity_max_abs_dI": 2.842170943040401e-14,
+    "eco2_floor": {
+     "FLOORED": 48705,
+     "FLOORLESS": 1295
+    }
+   },
+   {
+    "z": 7,
+    "rho_z": 0.2803139467251692,
+    "ln_rho_z": -1.2718450656269096,
+    "census": {
+     "ABOVE SHELL": 0,
+     "LIFE BAND": 0,
+     "SHELL": 0,
+     "SEAM": 0,
+     "TECH GAP": 29,
+     "UNNAMED": 40977,
+     "GAS GAP": 8994,
+     "BELOW FLOOR": 0
+    },
+    "life": 0,
+    "life_fraction": 0.0,
+    "modal_band": "UNNAMED",
+    "transport_parity_max_abs_dI": 2.842170943040401e-14,
+    "eco2_floor": {
+     "FLOORED": 48980,
+     "FLOORLESS": 1020
+    }
+   },
+   {
+    "z": 8,
+    "rho_z": 0.25669480945758805,
+    "ln_rho_z": -1.3598674115759801,
+    "census": {
+     "ABOVE SHELL": 0,
+     "LIFE BAND": 0,
+     "SHELL": 0,
+     "SEAM": 0,
+     "TECH GAP": 5,
+     "UNNAMED": 38811,
+     "GAS GAP": 11184,
+     "BELOW FLOOR": 0
+    },
+    "life": 0,
+    "life_fraction": 0.0,
+    "modal_band": "UNNAMED",
+    "transport_parity_max_abs_dI": 2.842170943040401e-14,
+    "eco2_floor": {
+     "FLOORED": 49179,
+     "FLOORLESS": 821
+    }
+   },
+   {
+    "z": 9,
+    "rho_z": 0.23723923413556233,
+    "ln_rho_z": -1.4386862202432495,
+    "census": {
+     "ABOVE SHELL": 0,
+     "LIFE BAND": 0,
+     "SHELL": 0,
+     "SEAM": 0,
+     "TECH GAP": 2,
+     "UNNAMED": 36339,
+     "GAS GAP": 13659,
+     "BELOW FLOOR": 0
+    },
+    "life": 0,
+    "life_fraction": 0.0,
+    "modal_band": "UNNAMED",
+    "transport_parity_max_abs_dI": 2.842170943040401e-14,
+    "eco2_floor": {
+     "FLOORED": 49298,
+     "FLOORLESS": 702
+    }
+   },
+   {
+    "z": 10,
+    "rho_z": 0.22090248611385613,
+    "ln_rho_z": -1.510033914142909,
+    "census": {
+     "ABOVE SHELL": 0,
+     "LIFE BAND": 0,
+     "SHELL": 0,
+     "SEAM": 0,
+     "TECH GAP": 1,
+     "UNNAMED": 33909,
+     "GAS GAP": 16090,
+     "BELOW FLOOR": 0
+    },
+    "life": 0,
+    "life_fraction": 0.0,
+    "modal_band": "UNNAMED",
+    "transport_parity_max_abs_dI": 2.842170943040401e-14,
+    "eco2_floor": {
+     "FLOORED": 49405,
+     "FLOORLESS": 595
+    }
+   }
+  ],
+  "transport_parity_max_abs_dI_all_z": 2.842170943040401e-14
+ },
+ "frozen_checks": {
+  "KC1_run_tests": {
+   "passed": 8,
+   "total": 8,
+   "pass": true
+  },
+  "KC2_stack_accord_EQS1086": {
+   "max_abs_dev_vs_EQS1086_live_run": 0.0,
+   "pass": true,
+   "read": "the chip re-executed on its filed inputs reproduces the filed EQS-1086 live-run values for STACK, BUDGET and POPULATION exactly (dev 0.0) - determinism of the filed software, not a new measurement"
+  },
+  "KC3_slice_definition": {
+   "rows": 50000,
+   "all_mod_701_residue_7": true,
+   "pass": true
+  },
+  "KC4_checksum": {
+   "max_abs_dev": 5.605193857299268e-45,
+   "pass": true
+  },
+  "KC5_transport_parity": {
+   "max_abs_dI_all_z": 2.842170943040401e-14,
+   "pass": true
+  },
+  "KC6_census_sums": {
+   "z0_sum": 50000,
+   "sweep_sums": [
+    50000,
+    50000,
+    50000,
+    50000,
+    50000,
+    50000,
+    50000,
+    50000,
+    50000,
+    50000,
+    50000
+   ],
+   "pass": true
+  },
+  "KC7_floor_census_sum": {
+   "FLOORED": 27222,
+   "FLOORLESS": 22778,
+   "pass": true
+  }
+ },
+ "frozen_check_count": {
+  "passed": 7,
+  "total": 7,
+  "tally": "counted by this script from the check returns, not tallied in prose"
+ },
+ "face_statements": [
+  "THE CHIP, AS FILED: run_tests() 8/8 PASS. STACK (ECO1) seats - geosphere 183.40029306350823, ocean 170.86274568045144, atmosphere 162.45489947905986, technosphere 149.77773675827967, humanity 138.25840846059975; spacings 12.53754738305679 / 8.407846201391578 / 12.677162720780188 / 11.51932829767992; span 45.141884602908476. Two-axis: geosphere IN SHELL + FLOORED; ocean, technosphere, humanity IN SHELL + EMPTY BAND; atmosphere OTHER + EMPTY BAND. FLOOR (ECO2) 241-station sweep: host FLOORED at all epochs TRUE, rungs FLOORLESS at all epochs TRUE. Every STACK, BUDGET and POPULATION value reproduces the filed EQS-1086 live run at dev 0.0 (KC2) - determinism of the filed software on its filed inputs",
+  "BUDGET (ECO3), AS FILED: audit - open_over_internal 9.768085106382978, open_over_human 23.351983723296033, two_lights EMITTED. The accounts gate stands exactly as filed: close('open_term') raises 'account open_term stands OPEN/UNRESOLVED - an ecosystem ledger is not closed by declaration'. The ledger is NOT closed by this run and no closure was forced; the open term stands UNRESOLVED, as filed at EQS-1081/1085",
+  "CYCLE (ECO4): interior priced at log10 Xi 79.49; interior direct stands UNRESOLVED - direct in-place measurement, no instrument reads the deep interior; spheres from interior output: atmosphere, ocean; species from spheres: humanity. POPULATION (ECO5): seat(62 kg, 1010, 8.2e9) = 138.25840846059975 (the humanity seat itself, by construction of the filed form); artefact_vs_makers - gap 11.51932829767992 nats, artefact ABOVE makers TRUE; growth at the filed 3%/yr - technosphere seat 150.22773675827966 (10 yr), 152.02773675827967 (50 yr), 154.27773675827967 (100 yr)",
+  "CLOCK (ECO6) ON ITS FILED CENSUS: the standing PDG-2025 census file (EQS-702; 3,257 rows, 3,255 distinct names as the core dedupes) - live membership over the run's z grid: 7, 7, 7, 11, 12, 13, 13, 13, 13, 16, 18 at z = 0..10. Membership GROWS with z: rho(z) falls, the product (m/MST)^(3/2) x rho(z) shrinks, and more of the roster satisfies <= LIVE_RULE. CORRECTION ON THE FACE: the first-pass compute script printed this read with the direction inverted; the counts were never wrong and no number changed - the defect was narration only, kept here per standing practice",
+  "THE SKY, MOD 701 (fresh pull, 2026-12-31; SHA-256 743686256550b2cb8dc087214d15cdd6f10bd3ba41f43de78d6312d1c3e61bc3): z=0 census through gas_core.reg - ABOVE SHELL 58 / LIFE BAND 5,554 / SHELL 28,517 / SEAM 735 / TECH GAP 7,281 / UNNAMED 6,812 / GAS GAP 1,043 / BELOW FLOOR 0. LIFE 5,554 = 0.11108, inside the filed slice span [0.10956, 0.11518] (a labelled comparison, not a bar). Modal band SHELL at z=0. Transport over z = 0..10 on the chip's own clock: LIFE peaks at z=1 (11,610, 0.23220), falls 1,507 / 200 / 17 / 2, and is EMPTY from z=6; the modal band is UNNAMED from z=1 on; transport parity max |dI| 2.8e-14 over the grid (float-tail class; 0.0 at z=0). Pull history on the face: the archive's synchronous queue returned SERVICE ERROR 503 (queue full, 150 jobs) on the first seven attempts of 2026-12-31 and the pull was retried per the standing route until the CSV landed; the error page is preserved beside the slice",
+  "THE CHIP'S OWN FLOOR ON THE SKY: under ECO2's band [176.80, 202.47] applied to the slice E seats - at z=0, FLOORED 27,222 / FLOORLESS 22,778; under the chip's own transport (E + ln rho(z)) the FLOORED count climbs with z (40,043 at z=1; 49,405 at z=10) as the band's ceiling admits more of the slice from below. Slice E span at z=0: 199.7199786738356 to 205.88836629373534, median 202.42733569096043 - the slice sits at the TOP of the chip's floor band, a stellar population read against an ecosystem band; the census is the chip's face on the sky, stated as computed, and no accord or kill attaches to it",
+  "CHECKSUM: Kd_U x T-dagger = 2.6978356e-29 K on the EQS-2064 FC3 grid, max |dev| 5.605193857299268e-45 - the same float-tail value the prior slices returned; an identity by construction of the filed clock faces (10.16 x 2.65535e-30), verified numerically, not a measurement. FROZEN CHECKS 7/7 PASS (KC1-KC7, counted by script from the check returns). The finished pipeline was re-executed once end-to-end: every computed value reproduced identically",
+  "STANDING: this record runs the filed software chip and a fresh archive slice; it files no design, poses nothing, designates nothing, seals nothing. Reading B (GOES/USGS living-sky) was not ordered and not run. UNSEALED; VAL-001 = 0; census 123 named / 216 laws unmoved; chip NOT BUILT"
+ ],
+ "status": "FILED - THE ECOSYSTEM CHIP RUN WITH THE SKY, MOD 701: SIX CORES EXECUTED UNMODIFIED, RUN_TESTS 8/8, FROZEN CHECKS 7/7, LIFE 5,554 (0.11108) AT Z=0, ECO2 FLOORED 27,222 / FLOORLESS 22,778; UNSEALED; VAL-001 = 0",
+ "val001": 0,
+ "sealed": false,
+ "run_artifacts": {
+  "compute_script": "statechip/run2072_compute.py",
+  "filer": "statechip/file_eqs2072.py",
+  "results": "statechip/run2072_results.json",
+  "slice_csv": "univdyn/gaia_dr4_mod701_7.csv",
+  "slice_errorpage": "univdyn/gaia_dr4_mod701_7_errorpage.html",
+  "chip_file": "ecochip/ecochip.py"
+ },
+ "payload_note": "payload_sha256 computed over the canonical record (sort_keys, compact separators) excluding the payload_sha256 and crypto fields; the datapack decrypts to exactly those canonical bytes.",
+ "payload_sha256": "7fd1a85a9d0240a04a4c8c975352b4031943127e40e60edd176837a7a32f388d",
+ "crypto": {
+  "scheme": "ML-KEM-1024 -> HKDF-SHA256 -> AES-256-GCM",
+  "ciphertext_sha256": "d23b9b1297f8c2b0b44f4b834aeddbd4d353264168e828f68737ee9eb546d867",
+  "filed_at": "2026-12-31T16:13:16.439722+00:00"
+ }
+}
